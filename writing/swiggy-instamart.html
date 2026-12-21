@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<title>Swiggy Instamart — Growth Teardown · Manoj Kumar P M</title>
+<meta name="description" content="Growth teardown of Swiggy Instamart Q4 FY25 to Q1 FY27: flat GOV vs rising NOV, correcting the +0.2% vs -0.2% margin sign error, and cohort selection vs deepening.">
+<script src="../js/theme-init.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/dossier.css">
+</head>
+<body>
+<canvas id="chrome-bg-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="Primary">
+      <a class="wordmark" href="../index.html">Manoj Kumar P M</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#writing" aria-current="page">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" id="menu-toggle">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-menu">
+      <ul>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a class="btn btn-primary mobile-resume" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="subpage-hero">
+    <div class="wrap">
+      <div class="mode-bar-wrap">
+        <span class="mode-meta-caption">Growth Teardown · Multi-Mode View</span>
+        <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
+          <div class="mode-group" role="group" aria-label="Color theme">
+            <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+            <button class="mode-btn" type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          </div>
+          <span class="mode-divider" aria-hidden="true"></span>
+          <button class="mode-btn is-chrome-btn" type="button" data-toggle-chrome aria-pressed="true">
+            <span class="chrome-state-text">Chrome: On</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="breadcrumb">
+        <a href="../index.html">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#writing">Memos</a>
+        <span aria-hidden="true">/</span>
+        <span>Swiggy Instamart</span>
+      </p>
+      <h1>The Discount Mirage: Swiggy Instamart Growth Teardown</h1>
+      <p class="subpage-lead">A reproducible Python financial teardown across Q4 FY25 – Q1 FY27 (6/6 validation checks passing against management disclosures). Reveals why flat GOV masked disciplined discount withdrawal—and why user pruning has not yet proven true cohort deepening.</p>
+      <div class="subpage-actions">
+        <a class="btn btn-primary" href="https://github.com/manojkumarpm651-hub/swiggy-instamart-growth-teardown" target="_blank" rel="noopener noreferrer">Open GitHub Teardown &amp; Python Scripts ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/swiggy-instamart-growth-teardown/blob/main/memo.pdf" target="_blank" rel="noopener noreferrer">Download Memo PDF ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap dossier-body">
+    <!-- Core Finding -->
+    <section aria-labelledby="finding-heading">
+      <div class="block-head">
+        <p class="eyebrow">01 · Central Diagnosis</p>
+        <h2 id="finding-heading">Selection vs. Cohort Deepening</h2>
+        <p>Three quarters of flat Gross Order Value (₹7,938 Cr → ₹7,881 Cr → ₹7,907 Cr) were widely misread as a demand plateau. Behind the scenes, Net Order Value climbed <strong style="color:var(--ink)">+6.7%</strong>, discount spend per order dropped <strong style="color:var(--ink)">22.5%</strong>, and contribution margin surged from <strong style="color:var(--ink)">−2.5% to −0.2%</strong>—while order frequency (<strong style="color:var(--ink)">2.74</strong>) and day-adjusted order growth (<strong style="color:var(--ink)">+8.2% → +1.0%</strong>) still await recovery.</p>
+      </div>
+
+      <div class="proof-strip" style="margin-top:0;">
+        <div class="proof-cell">
+          <strong>+6.7%</strong>
+          <span>NOV Expansion Across 3 Flat-GOV Quarters</span>
+        </div>
+        <div class="proof-cell">
+          <strong>−22.5%</strong>
+          <span>Discount Per Order Withdrawn</span>
+        </div>
+        <div class="proof-cell">
+          <strong>2.74</strong>
+          <span>Derived Instamart Order Frequency</span>
+        </div>
+        <div class="proof-cell">
+          <strong>6 / 6</strong>
+          <span>Python Checks Verified vs. Filings</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Traps in Public Data -->
+    <section aria-labelledby="traps-heading">
+      <div class="block-head">
+        <p class="eyebrow">02 · Public Data Corrections</p>
+        <h2 id="traps-heading">Four Analytical Traps Caught in the Numbers</h2>
+      </div>
+
+      <div class="matrix-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Trap</th>
+              <th>Commonly Circulated Claim</th>
+              <th>Primary-Source Correction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>1 · Blended Frequency</th>
+              <td>Citing <code>4.01</code> orders/month as Instamart disengagement.</td>
+              <td><code>4.01</code> spans Food Delivery + Quick Commerce (confirmed by CFO). Derived Instamart-only frequency is <strong style="color:var(--ink)">2.74</strong>.</td>
+            </tr>
+            <tr>
+              <th>2 · Blinkit Growth Comparison</th>
+              <td>Comparing Instamart <code>68.8%</code> vs Blinkit <code>95.4%</code> directly.</td>
+              <td>Mixes Instamart GOV growth with Blinkit NOV growth (~90% shifted to 1P inventory-led recognition).</td>
+            </tr>
+            <tr>
+              <th>3 · Margin Sign Error</th>
+              <td>Press citing Q1 FY27 contribution margin as <code>+0.2%</code>.</td>
+              <td>CEO explicitly stated <strong style="color:var(--ink)">−0.2%</strong> on the earnings call (May 2026 hit monthly breakeven; quarter remained negative).</td>
+            </tr>
+            <tr>
+              <th>4 · Moving Cohort Unit</th>
+              <td>Reading GOV-indexed cohort spend as pure organic expansion.</td>
+              <td>Discount ratio shifted 16 percentage points over the window; removing discount inflation compresses expansion.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Python-Generated Exhibits -->
+    <section aria-labelledby="swiggy-figs-heading">
+      <div class="block-head">
+        <p class="eyebrow">03 · Reproducible Python Exhibits</p>
+        <h2 id="swiggy-figs-heading">Charts generated from <code>src/analysis.py</code></h2>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot-card">
+          <img src="../assets/swiggy/fig1_three_measures.png" alt="Three measures moving in different directions across Q4 FY25 to Q1 FY27" loading="lazy">
+          <figcaption><span>Fig 1 — Flat GOV vs. rising NOV and orders</span><span class="mono">assets/fig1_three_measures.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/swiggy/fig2_gov_bridge.png" alt="GOV bridge showing volume +463 Cr and price/mix -518 Cr" loading="lazy">
+          <figcaption><span>Fig 2 — GOV bridge (+₹463 Cr volume / −₹518 Cr mix)</span><span class="mono">assets/fig2_gov_bridge.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/swiggy/fig3_aov_split.png" alt="AOV decomposition showing 77% of fall is discount withdrawal" loading="lazy">
+          <figcaption><span>Fig 3 — 77% of AOV fall is discount withdrawal</span><span class="mono">assets/fig3_aov_split.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/swiggy/fig5_frequency.png" alt="Derived Instamart frequency vs blended Swiggy platform frequency" loading="lazy">
+          <figcaption><span>Fig 5 — Derived Instamart frequency vs. platform 4.01</span><span class="mono">assets/fig5_frequency.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="padding-top:0;">
+      <span>Back to <a href="../index.html">Portfolio Index →</a></span>
+      <div class="footer-links">
+        <a href="duolingo-india.html">Duolingo Memo</a>
+        <a href="../work/northstar.html">Northstar v1 vs v2</a>
+        <a href="https://github.com/manojkumarpm651-hub/swiggy-instamart-growth-teardown" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/chrome-motion.js"></script>
+<script src="../js/dossier.js"></script>
+</body>
+</html>

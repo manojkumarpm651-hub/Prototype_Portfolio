@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manojkumarpm651-hub.github.io/">
+<meta property="og:title" content="Manoj Kumar P M — AI Product Manager">
+<meta property="og:description" content="AI product builds, Northstar v1-to-v2 architecture comparison, virtual StarkScan security runner, and primary-source strategy memos.">
+<meta property="og:image" content="https://manojkumarpm651-hub.github.io/og-image.png">
+<meta name="author" content="Manoj Kumar P M">
+<meta name="description" content="Manoj Kumar P M, AI Product Manager in Bengaluru. Multi-mode bento portfolio with Dark, Light, and Liquid Chrome backdrop controls, live product builds, and primary-source memos.">
+<title>Manoj Kumar P M — AI Product Manager</title>
+<script src="js/theme-init.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/dossier.css">
+</head>
+<body>
+<canvas id="chrome-bg-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="Primary">
+      <a class="wordmark" href="#top">Manoj Kumar P M</a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#writing">Memos</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" id="menu-toggle">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-menu">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#writing">Memos</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn btn-primary mobile-resume" href="Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero Bento Canvas -->
+  <section class="hero-section" id="top">
+    <div class="wrap">
+      <div class="mode-bar-wrap">
+        <span class="mode-meta-caption">Portfolio Edition · Multi-Mode Studio</span>
+        <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
+          <div class="mode-group" role="group" aria-label="Color theme">
+            <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+            <button class="mode-btn" type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          </div>
+          <span class="mode-divider" aria-hidden="true"></span>
+          <button class="mode-btn is-chrome-btn" type="button" data-toggle-chrome aria-pressed="true">
+            <span class="chrome-state-text">Chrome: On</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy-tile">
+          <div>
+            <p class="hero-kicker">AI Product Manager · Whitefield, Bengaluru</p>
+            <h1>Decide First. <span class="accent-word">Build To Prove It.</span></h1>
+            <p class="hero-lead">Shipped AI products, confined security systems, and Python-audited growth memos. Every build states what runs live today, owns its toughest architectural trade-off, and links straight to production URLs and public GitHub code.</p>
+          </div>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#work">Explore Live Work ↓</a>
+            <a class="btn btn-secondary" href="work/northstar.html">Compare Northstar v1 vs v2 →</a>
+            <a class="btn btn-ghost" href="Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé ↗</a>
+          </div>
+        </div>
+
+        <aside class="hero-visual-tile" aria-label="Profile and direct index">
+          <div class="hero-art-layer">
+            <img src="assets/studio/hero-prism.jpg" alt="Architectural obsidian and glass monolith sculpture with dramatic edge lighting" referrerPolicy="no-referrer">
+            <div class="hero-art-scrim" aria-hidden="true"></div>
+          </div>
+
+          <div class="hero-overlay-body">
+            <div class="portrait-box">
+              <!-- Replace SVG with <img src="portrait.jpg" alt="Portrait of Manoj Kumar P M"> when ready -->
+              <div class="portrait-avatar" role="img" aria-label="Portrait photo placeholder">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <circle cx="16" cy="11" r="5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M7 26C8.5 21.2 11.8 19 16 19C20.2 19 23.5 21.2 25 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="portrait-meta">
+                <strong>Manoj Kumar P M</strong>
+                <span>APM &amp; AI PM · Bengaluru / Remote</span>
+              </div>
+            </div>
+
+            <div class="quick-index-grid" aria-label="Direct case study links">
+              <a class="quick-index-link" href="work/northstar.html">
+                <span>Northstar v1/v2</span>
+                <span>Open →</span>
+              </a>
+              <a class="quick-index-link" href="work/starkscan.html">
+                <span>StarkScan Win11</span>
+                <span>Lab →</span>
+              </a>
+              <a class="quick-index-link" href="writing/duolingo-india.html">
+                <span>Duolingo India</span>
+                <span>Memo →</span>
+              </a>
+              <a class="quick-index-link" href="writing/swiggy-instamart.html">
+                <span>Instamart</span>
+                <span>Data →</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="proof-strip" aria-label="Portfolio evidence metrics">
+        <div class="proof-cell">
+          <strong>58 / 58</strong>
+          <span>Automated checks passing on Northstar v2</span>
+        </div>
+        <div class="proof-cell">
+          <strong>~0.7 ms</strong>
+          <span>Scan speed per file in StarkScan (Go)</span>
+        </div>
+        <div class="proof-cell">
+          <strong>2</strong>
+          <span>Python-verified market &amp; growth memos</span>
+        </div>
+        <div class="proof-cell">
+          <strong>9.4 / 10</strong>
+          <span>IIT Roorkee × Masai PM Capstone Score</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subtle Typographic Marquee Divider -->
+  <div class="ribbon-strip" aria-hidden="true">
+    <div class="ribbon-track">
+      <span>selected works</span><span>·</span>
+      <span>northstar v1 vs v2</span><span>·</span>
+      <span>starkscan virtual win11 runner</span><span>·</span>
+      <span>snap-to-stock 2.0</span><span>·</span>
+      <span>duolingo india strategy memo</span><span>·</span>
+      <span>swiggy instamart growth teardown</span><span>·</span>
+      <span>selected works</span><span>·</span>
+      <span>northstar v1 vs v2</span><span>·</span>
+      <span>starkscan virtual win11 runner</span><span>·</span>
+      <span>snap-to-stock 2.0</span><span>·</span>
+      <span>duolingo india strategy memo</span><span>·</span>
+      <span>swiggy instamart growth teardown</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- Selected Work Bento Grid -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <p class="eyebrow">01 · Selected Work</p>
+          <h2>Shipped AI Products &amp; Systems</h2>
+          <p>Compare full-stack platform evolutions side by side, test StarkScan live in your browser, or inspect every commit on GitHub.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter product case studies">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (3)</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI Products</button>
+          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Security &amp; Systems</button>
+        </div>
+      </div>
+
+      <div class="bento-work-grid">
+        <!-- Bento 1 (Full-width Featured): Northstar v1 vs v2 -->
+        <article class="project-panel is-featured" data-category="ai" data-tone="emerald">
+          <div class="project-top">
+            <div>
+              <p class="project-meta-line">01 · B2B2C · US Healthcare Navigation · Dual Live Builds</p>
+              <h3>Northstar: Prototype v1 vs. Upgraded Platform v2</h3>
+            </div>
+            <span class="meta-note is-live">Both Live · 58/58 Tests Passing</span>
+          </div>
+
+          <div class="featured-split">
+            <div style="display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
+              <div>
+                <p class="project-decision">How can a post-diagnosis care companion empower patients while staying strictly non-device under FDA Clinical Decision Support guidance?</p>
+                <p class="project-copy">Started as a rapid Lovable + Make.com + Supabase prototype to validate CMS Principal Illness Navigation workflows in days—then evolved into an auto-adaptive TypeScript platform powered by Nitro server routes, 14 RBAC-enforced Firestore collections, and dedicated Hospital and Admin QA portals.</p>
+              </div>
+              <div class="tradeoff-box">
+                <strong>Key Trade-off:</strong> Upgrading from Make.com/Supabase to TanStack Start + Nitro + Firebase RBAC eliminated third-party payload retention and shared-secret webhooks—investing engineering depth to deliver auditable, server-side safety gates.
+              </div>
+            </div>
+
+            <div class="visual-compare-frame">
+              <div class="visual-shot-tile">
+                <div>
+                  <div class="visual-shot-img">
+                    <img src="assets/northstar-old/grounded.png" alt="Old Northstar v1 grounded reply interface" loading="lazy">
+                  </div>
+                  <div class="visual-shot-body">
+                    <div class="evo-box-head">
+                      <strong>v1 · Prototype</strong>
+                      <span class="meta-note">10/10 tests</span>
+                    </div>
+                    <ul>
+                      <li>Lovable + Make.com + Supabase</li>
+                      <li>Manual topic picker + lexical DB</li>
+                      <li>Shared-secret webhook gate</li>
+                    </ul>
+                    <div class="evo-links">
+                      <a class="btn btn-secondary btn-sm" href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Try v1 ↗</a>
+                      <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/northstar-navigator-guide" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="visual-shot-tile is-v2">
+                <div>
+                  <div class="visual-shot-img">
+                    <img src="assets/northstar-new/grounded-companion.png" alt="New Northstar v2 auto-adaptive SSE companion interface" loading="lazy">
+                  </div>
+                  <div class="visual-shot-body">
+                    <div class="evo-box-head">
+                      <strong>v2 · Upgraded</strong>
+                      <span class="meta-note is-live">58/58 tests</span>
+                    </div>
+                    <ul>
+                      <li>TanStack Start + Nitro + Firebase</li>
+                      <li>Auto-adaptive SSE + WAV TTS</li>
+                      <li>Pre-model 911/988 &amp; dosing gates</li>
+                    </ul>
+                    <div class="evo-links">
+                      <a class="btn btn-primary btn-sm" href="https://northstar-navigator-guide.ai.studio/" target="_blank" rel="noopener noreferrer">Try v2 ↗</a>
+                      <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-actions">
+            <div class="action-group">
+              <a class="btn btn-primary" href="work/northstar.html">Compare Old vs New Side by Side →</a>
+              <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded" target="_blank" rel="noopener noreferrer">Upgraded Repo ↗</a>
+              <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/northstar-navigator-guide" target="_blank" rel="noopener noreferrer">Original Repo ↗</a>
+            </div>
+            <span class="stack-caption">React 19 · TanStack · Nitro · @google/genai · Firebase RBAC</span>
+          </div>
+        </article>
+
+        <!-- Bento 2 (Half-Width): StarkScan -->
+        <article class="project-panel" data-category="systems" data-tone="cobalt">
+          <div style="display:grid;gap:18px;">
+            <div class="bento-art-plate">
+              <img src="assets/studio/starkscan-vault.jpg" alt="Geometric dark obsidian security cube representing StarkScan confinement" loading="lazy" referrerPolicy="no-referrer">
+            </div>
+
+            <div class="project-top" style="padding-bottom:14px;">
+              <div>
+                <p class="project-meta-line">02 · Security Tooling · Go Stdlib CLI + Virtual Win11 Lab</p>
+                <h3>StarkScan: Confined Local Scanner</h3>
+              </div>
+              <span class="meta-note is-accent">Win11 Sandbox Live</span>
+            </div>
+
+            <p class="project-decision" style="margin:0;">How do you guarantee a security scanner stays strictly inside approved folders and never leaks secrets in its output?</p>
+            <p class="project-copy" style="margin:0;">Zero-dependency Go binary powering four high-speed detection engines inside a simulated Windows 11 Pro &amp; PowerShell 7 runner with deterministic scope refusal (<code>SCOPE01</code>/<code>SCOPE02</code>) and secret masking (<code>ghp_****…2p</code>).</p>
+
+            <table class="spec-table" aria-label="StarkScan specification">
+              <tbody>
+                <tr><th>Confinement</th><td>Canonical path &amp; hardlink gate (<code>SCOPE01</code>, <code>SCOPE02</code>) — Built</td></tr>
+                <tr><th>Win11 Demo</th><td><code>Q3-Finance-Audit\</code> run: 4 scanned · 2 blocked · 11 findings (exit 1)</td></tr>
+                <tr><th>Throughput</th><td>~0.7 ms/file · 27× literal pre-filter acceleration — Verified</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="project-actions">
+            <div class="action-group">
+              <a class="btn btn-primary btn-sm" href="work/starkscan.html">Launch Win11 Lab →</a>
+              <a class="btn btn-secondary btn-sm" href="work/starkscan.html#verified-run">Run Screens</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/packaging/LIMITATIONS.txt" target="_blank" rel="noopener noreferrer">Limitations ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bento 3 (Half-Width): Snap-to-Stock 2.0 (Clean on-page presentation, minimal interaction) -->
+        <article class="project-panel" id="snap-to-stock" data-category="ai" data-tone="peach">
+          <div style="display:grid;gap:18px;">
+            <div class="bento-art-plate">
+              <img src="assets/studio/snap-stock-optic.jpg" alt="Isometric dark invoice optical scan laser grid representing Snap-to-Stock 2.0" loading="lazy" referrerPolicy="no-referrer">
+            </div>
+
+            <div class="project-top" style="padding-bottom:14px;">
+              <div>
+                <p class="project-meta-line">03 · B2B SaaS · Indian MSMEs · Vyapar Prototype</p>
+                <h3>Snap-to-Stock 2.0: Bill Verification</h3>
+              </div>
+              <span class="meta-note is-warn">Vyapar Rebuild Next</span>
+            </div>
+
+            <p class="project-decision" style="margin:0;">Turning handwritten supplier bills into trusted inventory ledgers—without silent GST hallucinations.</p>
+            <p class="project-copy" style="margin:0;">Engineered after Gemini Flash invented an unprinted 18% GST rate at 1.0 confidence: enforces deterministic arithmetic validation, a 0.85 confidence gate, and split-screen ledger approval. <em>(Currently scoped for a full-scale rebuild tailored to Vyapar.)</em></p>
+
+            <table class="spec-table" aria-label="Snap-to-Stock 2.0 built versus designed">
+              <tbody>
+                <tr><th>Extraction</th><td>Gemini Flash via Make.com + Supabase — Shipped</td></tr>
+                <tr><th>Guardrails</th><td>Deterministic math check, GST dedupe &amp; 0.85 gate — Shipped</td></tr>
+                <tr><th>Next Rebuild</th><td>Golden-bill eval harness, Sarvam Vision &amp; GST RAG — Scoped</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="project-actions">
+            <div class="action-group">
+              <a class="btn btn-secondary btn-sm" href="https://bill-to-stock-swift.lovable.app" target="_blank" rel="noopener noreferrer">Try Prototype ↗</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/bill-to-stock-swift" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+            </div>
+            <span class="stack-caption">3-Day Rapid v1 Build</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategy & Decision Memos -->
+  <section class="section" id="writing">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <p class="eyebrow">02 · Strategy &amp; Growth Memos</p>
+          <h2>Primary-Source Strategy</h2>
+          <p>Every teardown models unit economics directly in Python from audited SEC filings, earnings transcripts, and live product pricing checks.</p>
+        </div>
+      </div>
+
+      <div class="memo-grid">
+        <article class="memo-card" data-tone="violet">
+          <div>
+            <p class="memo-kicker">Market Entry · Case Study 01 · July 2026 Audit</p>
+            <h3>Duolingo in India</h3>
+            <p class="memo-thesis">Monetize the Outcome, Not the Access</p>
+            <p class="memo-desc">Maps a decisive three-way strategy for Duolingo's top-five user market: keep India free, rely on ₹519–₹2,150/yr Play subscriptions, or make the Duolingo English Test (UPI-first checkout, ₹3,150 rush upsell) the core growth engine while tackling the ~17% 2025 DET volume drop.</p>
+          </div>
+          <figure class="memo-figure">
+            <img src="assets/duolingo/fig1_det_volume.png" alt="Duolingo English Test estimated volume trend rising to 723K in 2024 and declining to 600K in 2025" loading="lazy">
+            <figcaption>Fig 1 — DET volume fell ~17% in 2025 while India lost #1 DET spot to China.</figcaption>
+          </figure>
+          <div class="action-group">
+            <a class="btn btn-primary btn-sm" href="writing/duolingo-india.html">Read Strategy Memo →</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/duolingo-india-strategy-memo" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="memo-card" data-tone="peach">
+          <div>
+            <p class="memo-kicker">Growth Teardown · Q4 FY25 – Q1 FY27</p>
+            <h3>Swiggy Instamart</h3>
+            <p class="memo-thesis">A Better Customer, Not a Deeper One</p>
+            <p class="memo-desc">Rebuilds Instamart unit economics from management disclosures—proving flat GOV (₹7,938 Cr → ₹7,907 Cr) concealed +6.7% NOV growth and −22.5% discount pullback, catching the viral <code>+0.2% vs −0.2%</code> margin sign error, and testing cohort quality.</p>
+          </div>
+          <figure class="memo-figure">
+            <img src="assets/swiggy/fig1_three_measures.png" alt="Chart comparing Instamart GOV, NOV, and orders across Q4 FY25 to Q1 FY27" loading="lazy">
+            <figcaption>Fig 1 — GOV stayed flat while NOV rose 6.7% and discounts per order fell 22.5%.</figcaption>
+          </figure>
+          <div class="action-group">
+            <a class="btn btn-primary btn-sm" href="writing/swiggy-instamart.html">Read Growth Teardown →</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/swiggy-instamart-growth-teardown" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method: Operating Flow + 3x2 Principles Matrix -->
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <p class="eyebrow">03 · Operating Model &amp; Principles</p>
+          <h2>How Decisions Ship Cleanly</h2>
+          <p>The product discipline behind every build, architectural pivot, and strategy memo in this portfolio.</p>
+        </div>
+      </div>
+
+      <div class="flow-box" aria-label="Product operating workflow">
+        <div class="flow-tabs" role="tablist" aria-label="Operating workflow steps">
+          <button class="flow-tab" type="button" role="tab" data-flow-step="01" aria-selected="true">
+            <span class="flow-tab-num">Step 01</span>
+            <strong>Frame Open Fork</strong>
+          </button>
+          <button class="flow-tab" type="button" role="tab" data-flow-step="02" aria-selected="false">
+            <span class="flow-tab-num">Step 02</span>
+            <strong>Verify Firsthand</strong>
+          </button>
+          <button class="flow-tab" type="button" role="tab" data-flow-step="03" aria-selected="false">
+            <span class="flow-tab-num">Step 03</span>
+            <strong>Enforce Guardrails</strong>
+          </button>
+          <button class="flow-tab" type="button" role="tab" data-flow-step="04" aria-selected="false">
+            <span class="flow-tab-num">Step 04</span>
+            <strong>Audit &amp; Prove</strong>
+          </button>
+        </div>
+
+        <div class="flow-detail-panel is-active" role="tabpanel" data-flow-panel="01">
+          <p class="flow-detail-copy"><strong style="color:var(--ink)">Decision First:</strong> Every build opens on a consequential fork—how Northstar assists post-diagnosis care safely under FDA rules, or why Duolingo should monetize outcomes in India instead of paywalling habit loops.</p>
+          <a class="btn btn-secondary btn-sm" href="work/northstar.html">See Northstar Fork →</a>
+        </div>
+        <div class="flow-detail-panel" role="tabpanel" data-flow-panel="02" hidden>
+          <p class="flow-detail-copy"><strong style="color:var(--ink)">Primary Proof Over Commentary:</strong> Live checkout rail testing, audited SEC filings, and full-unit economics reconstructed in Python replace recycled blog claims.</p>
+          <a class="btn btn-secondary btn-sm" href="writing/swiggy-instamart.html">Inspect 6/6 Python Audit →</a>
+        </div>
+        <div class="flow-detail-panel" role="tabpanel" data-flow-panel="03" hidden>
+          <p class="flow-detail-copy"><strong style="color:var(--ink)">Deterministic Before Probabilistic:</strong> Emergency 911/988 bypass gates (1–3 ms), StarkScan folder confinement (<code>SCOPE01</code>/<code>SCOPE02</code>), and 0.85 GST confidence gates never trust an LLM alone.</p>
+          <a class="btn btn-secondary btn-sm" href="work/starkscan.html">Run Win11 Confinement Lab →</a>
+        </div>
+        <div class="flow-detail-panel" role="tabpanel" data-flow-panel="04" hidden>
+          <p class="flow-detail-copy"><strong style="color:var(--ink)">Adversarial Sign-Off:</strong> Every repository ships with automated test suites (58/58 checks on Northstar v2) and a transparent Limitations register right alongside the live demo.</p>
+          <a class="btn btn-secondary btn-sm" href="writing/duolingo-india.html">Read Duolingo Memo →</a>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-cell">
+          <span class="method-num">01</span>
+          <h3>Frame the Open Fork</h3>
+          <p>Every engagement starts with a high-stakes decision that genuinely hangs in the balance—and updates as real outcomes land.</p>
+        </div>
+        <div class="method-cell">
+          <span class="method-num">02</span>
+          <h3>Verify Firsthand</h3>
+          <p>Primary SEC filings, shareholder letters, live checkout flows, and production telemetry always beat recycled industry commentary.</p>
+        </div>
+        <div class="method-cell">
+          <span class="method-num">03</span>
+          <h3>Prove It in Code</h3>
+          <p>Unit economics and safety guarantees are backed by reproducible Python scripts and automated test suites that fail loudly.</p>
+        </div>
+        <div class="method-cell">
+          <span class="method-num">04</span>
+          <h3>Document Edge Cases</h3>
+          <p>Sign errors, OCR hallucinations, and boundary limits uncovered during testing are surfaced openly right inside the repository.</p>
+        </div>
+        <div class="method-cell">
+          <span class="method-num">05</span>
+          <h3>Separate Live vs. Planned</h3>
+          <p>Shipping prototypes and future architecture roadmaps stay cleanly separated—every dossier flags exactly what runs today.</p>
+        </div>
+        <div class="method-cell">
+          <span class="method-num">06</span>
+          <h3>Secure by Design</h3>
+          <p>Secrets stay server-side, keys are isolated before release, and multi-tenant RBAC rules are stress-tested adversarially.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About, Experience & Education -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <p class="eyebrow">04 · Background</p>
+          <h2>Builder, Operator, Product Leader</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="prose-stack">
+          <p class="prose-lead">I'm Manoj Kumar P M, an Associate Product Manager focused on AI products in Bengaluru—combining an MCA foundation, Level-3 enterprise software escalation triage, and end-to-end shipped builds.</p>
+          <p>I pick problems with a clear "why now," set hard scope boundaries that keep AI workflows safe and compliant, and pair every growth metric with a deterministic guardrail. Prior technical builds also include the <strong>Caketopia POS &amp; Inventory System</strong> (Spring Boot + MySQL) and a 90%+ accuracy Python <strong>Email Spam Classifier</strong>. Off the clock, I build custom PCs, play badminton and cricket, and read fiction including <em>The Alchemist</em>, <em>Full Wolf Moon</em>, and Jo Nesbø's <em>Macbeth</em>. I speak Kannada natively alongside English, Hindi, and Telugu.</p>
+          <div class="now-panel">
+            <strong>WHAT I'M BUILDING NOW:</strong> Architecting the full-scale Snap-to-Stock rebuild for Vyapar, evolving StarkScan, and authoring a strategy teardown on Tesla Supercharger pricing post-NACS alongside an AI phishing-detection tool.
+          </div>
+        </div>
+
+        <div>
+          <h3 class="sub-title">Experience</h3>
+          <div class="exp-card">
+            <button class="exp-accordion-btn" type="button" aria-expanded="true" aria-controls="exp-panel-1">
+              <span class="exp-accordion-title">
+                <strong>Applied AI Product Builder &amp; PM Fellow</strong>
+                <span class="mono" style="font-size:0.74rem;color:var(--ink-soft)">Masai School × IIT Roorkee · Completed Sept 2026</span>
+              </span>
+              <span class="exp-accordion-meta">
+                <span>9.4 / 10 Capstone</span>
+                <span class="exp-chevron" aria-hidden="true">▾</span>
+              </span>
+            </button>
+            <div class="exp-panel" id="exp-panel-1">
+              <ul>
+                <li>Shipped Northstar v1 and v2 (React, TanStack Start, Nitro, Firebase RBAC) timed to CMS's Jan-2024 PIN billing rule, hitting 96/100 Lighthouse Accessibility and 58/58 automated checks.</li>
+                <li>Built Snap-to-Stock 2.0 (MSME distributor bill OCR collapsing 80–120 taps into one Gemini Flash vision call) and StarkScan (zero-dependency Go local security scanner).</li>
+                <li>Authored primary-source strategy and financial teardowns for Duolingo India and Swiggy Instamart verified directly in Python.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-card">
+            <button class="exp-accordion-btn" type="button" aria-expanded="true" aria-controls="exp-panel-2">
+              <span class="exp-accordion-title">
+                <strong>L3 Technical Support Intern</strong>
+                <span class="mono" style="font-size:0.74rem;color:var(--ink-soft)">Incadea India Private Limited · Feb 2023 – Jul 2023</span>
+              </span>
+              <span class="exp-accordion-meta">
+                <span>Dynamics BC · DMS</span>
+                <span class="exp-chevron" aria-hidden="true">▾</span>
+              </span>
+            </button>
+            <div class="exp-panel" id="exp-panel-2">
+              <ul>
+                <li>Owned Level-3 escalation triage, prioritizing fixes by business impact on live dealership operations and partnering with engineering to weigh trade-offs before version releases.</li>
+                <li>Coordinated across L2, Support, Development, and Management to resolve 5–6 multi-week escalations (~20–25% of total team load), building deep Dynamics BC / DMS workflow fluency.</li>
+                <li>Identified a systemic Windows OS-update root cause altering device identifiers and breaking server remote access—resolving it across 15–20 HQ-assigned dealerships and authoring a reusable knowledge-base fix.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub-title">Education, Certifications &amp; Publications</h3>
+          <table class="edu-table" aria-label="Education, certifications, and publications">
+            <tbody>
+              <tr>
+                <td>
+                  <strong>Future-Ready Product Management with Applied AI</strong>
+                  <span class="edu-sub">Masai School × IIT Roorkee · Completed Sept 2026</span>
+                </td>
+                <td>Capstone 9.4/10</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>McKinsey.org Forward Program</strong>
+                  <span class="edu-sub">McKinsey &amp; Company · Problem-solving, executive communication &amp; adaptability</span>
+                  <div class="cred-links">
+                    <a href="assets/credentials/mckinsey-forward.pdf" target="_blank" rel="noopener noreferrer">View Certificate PDF ↗</a>
+                  </div>
+                </td>
+                <td>Dec 16, 2026</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Journey to Cloud: Envisioning Your Solution</strong>
+                  <span class="edu-sub">IBM Academic Initiative · Foundational Cloud Architecture</span>
+                  <div class="cred-links">
+                    <a href="assets/credentials/ibm-journey-to-cloud.pdf" target="_blank" rel="noopener noreferrer">View Certificate PDF ↗</a>
+                    <a href="https://www.credly.com/badges/baee6d82-04c8-46c9-b7d2-bebc6abab19b" target="_blank" rel="noopener noreferrer">Verify on Credly ↗</a>
+                  </div>
+                </td>
+                <td>Jan 11, 2023</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Master of Computer Applications (MCA)</strong>
+                  <span class="edu-sub">New Horizon College of Engineering</span>
+                </td>
+                <td>CGPA 8.35</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Bachelor of Computer Applications (BCA)</strong>
+                  <span class="edu-sub">New Horizon College, Kasturinagar</span>
+                </td>
+                <td>CGPA 8.37</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Google Data Analytics Professional Certificate</strong>
+                  <span class="edu-sub">Coursera · SQL, Spreadsheets, Tableau &amp; Analytics</span>
+                </td>
+                <td>In progress</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>NPTEL Certified Coursework</strong>
+                  <span class="edu-sub">The Joy of Computing using Python · Operating Systems · Database Management Systems</span>
+                </td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Research Paper, ICSSIT-2023</strong>
+                  <span class="edu-sub">Co-author, <em>"Machine Learning for Identification of Immedicable Renal Disease"</em></span>
+                </td>
+                <td>2023</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <h2>Ready To Ship What Matters Next.</h2>
+        <p>Open to Associate Product Manager and AI Product Manager opportunities in Bengaluru or remote.</p>
+      </div>
+      <div>
+        <div class="action-group">
+          <button class="btn btn-primary" type="button" id="copy-email-btn" data-email="manojkumarpm651@gmail.com">
+            <span id="copy-email-label">Copy Email</span>
+          </button>
+          <a class="btn btn-secondary" href="Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé ↗</a>
+        </div>
+        <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Manoj Kumar P M · Whitefield, Bengaluru · <a href="mailto:manojkumarpm651@gmail.com" style="color:inherit;text-decoration:none;">manojkumarpm651@gmail.com</a></span>
+      <div class="footer-links">
+        <a href="Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+        <a href="https://www.linkedin.com/in/manoj-kumar-p-m-7a028a444" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/manojkumarpm651-hub" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/chrome-motion.js"></script>
+<script src="js/dossier.js"></script>
+</body>
+</html>

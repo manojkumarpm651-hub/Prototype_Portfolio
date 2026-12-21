@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<title>StarkScan — Virtual Scanner &amp; Case Study · Manoj Kumar P M</title>
+<meta name="description" content="Run StarkScan virtually in the browser using real confinement gate, secret redaction, malware, trait, and exposure rules from GitHub.">
+<script src="../js/theme-init.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/dossier.css">
+</head>
+<body>
+<canvas id="chrome-bg-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="Primary">
+      <a class="wordmark" href="../index.html">Manoj Kumar P M</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#work" aria-current="page">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" id="menu-toggle">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-menu">
+      <ul>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a class="btn btn-primary mobile-resume" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="subpage-hero">
+    <div class="wrap">
+      <div class="mode-bar-wrap">
+        <span class="mode-meta-caption">Virtual Sandbox · Multi-Mode View</span>
+        <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
+          <div class="mode-group" role="group" aria-label="Color theme">
+            <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+            <button class="mode-btn" type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          </div>
+          <span class="mode-divider" aria-hidden="true"></span>
+          <button class="mode-btn is-chrome-btn" type="button" data-toggle-chrome aria-pressed="true">
+            <span class="chrome-state-text">Chrome: On</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="breadcrumb">
+        <a href="../index.html">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>StarkScan</span>
+      </p>
+      <h1>StarkScan: Virtual Windows 11 &amp; Go Security Lab</h1>
+      <p class="subpage-lead">A zero-dependency Go security scanner engineered around an unbreakable trust promise: inspect only your chosen folders, block symlinks and hardlinks that escape scope, and automatically redact secrets before any report leaves disk—demonstrated live in a browser-simulated Windows 11 Pro sandbox.</p>
+      <div class="subpage-actions">
+        <a class="btn btn-primary" href="#starkscan-workbench">Launch Virtual Win11 Lab ↓</a>
+        <a class="btn btn-secondary" href="#verified-run">View Audited Run ↓</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">Open GitHub Repo ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/packaging/LIMITATIONS.txt" target="_blank" rel="noopener noreferrer">Known Limitations ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap dossier-body">
+    <!-- Interactive Virtual StarkScan Workbench -->
+    <section aria-labelledby="workbench-heading">
+      <div class="block-head">
+        <p class="eyebrow">01 · Browser-Simulated Windows 11 Pro + PowerShell 7.4</p>
+        <h2 id="workbench-heading">Run StarkScan Live in Your Browser</h2>
+        <p>Select a virtual Windows or POSIX workspace below, or edit any file path, payload, or shortcut target. The browser sandbox runs StarkScan's ported Go detection regexes, <code>Redact()</code> masking, path confinement refusals (<code>SCOPE01</code>/<code>SCOPE02</code>), and CLI exit codes in real time.</p>
+      </div>
+
+      <div class="scanner-shell" id="starkscan-workbench">
+        <div class="win-titlebar">
+          <div class="win-title-left">
+            <svg class="win-logo" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <rect x="1" y="1" width="6.5" height="6.5" rx="0.6"/>
+              <rect x="8.5" y="1" width="6.5" height="6.5" rx="0.6"/>
+              <rect x="1" y="8.5" width="6.5" height="6.5" rx="0.6"/>
+              <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="0.6"/>
+            </svg>
+            <span>StarkScan Desktop · Virtual Windows 11 Pro (x64)</span>
+          </div>
+          <div class="win-title-right">
+            <span class="win-env-badge">Browser-Simulated WinForms + CLI</span>
+            <span class="win-controls" aria-hidden="true">
+              <span class="win-ctrl-btn">—</span>
+              <span class="win-ctrl-btn">□</span>
+              <span class="win-ctrl-btn">×</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="scanner-toolbar">
+          <div class="scanner-presets" role="group" aria-label="Virtual workspace presets">
+            <button class="filter-btn" type="button" data-preset="windows-docs" aria-pressed="true">Windows 11 Docs</button>
+            <button class="filter-btn" type="button" data-preset="repo-leak" aria-pressed="false">Leaked Repo + Symlink</button>
+            <button class="filter-btn" type="button" data-preset="downloads-triage" aria-pressed="false">Downloads + EICAR</button>
+            <button class="filter-btn" type="button" data-preset="clean-tree" aria-pressed="false">Clean Tree + 64 MiB</button>
+          </div>
+          <div class="action-group">
+            <button class="btn btn-secondary btn-sm" type="button" id="add-vfile-btn">+ Add Virtual Doc</button>
+            <button class="btn btn-primary btn-sm" type="button" id="run-starkscan-btn">Run starkscan.exe</button>
+          </div>
+        </div>
+
+        <div class="scanner-grid">
+          <!-- Left: Windows Explorer Scope & Virtual Filesystem -->
+          <div class="scanner-inputs">
+            <div>
+              <span class="field-label">Windows Explorer · Approved Scope Folder</span>
+              <div class="win-addressbar" id="win-address-bar">THIS PC &gt; C:\Users\Manoj\Documents\Q3-Finance-Audit</div>
+            </div>
+
+            <div>
+              <span class="field-label">Documents Inside Scope (Click to Inspect or Edit)</span>
+              <div class="vfile-list" id="vfile-list"></div>
+            </div>
+
+            <div>
+              <label class="field-label" for="vfile-path">Document Path</label>
+              <input class="control-input mono" id="vfile-path" type="text">
+            </div>
+
+            <div>
+              <label class="field-label" for="vfile-symlink">Optional Shortcut / Link Target (test <code>SCOPE01</code> escape refusal)</label>
+              <input class="control-input mono" id="vfile-symlink" type="text" placeholder="Leave blank for regular file, e.g. C:\Users\Manoj\.ssh\id_rsa">
+            </div>
+
+            <div>
+              <label class="field-label" for="vfile-content">Document Payload</label>
+              <textarea class="control-textarea" id="vfile-content"></textarea>
+            </div>
+
+            <div>
+              <span class="field-label"><code>-checks</code> Engines</span>
+              <div class="checks-row">
+                <label class="check-opt"><input type="checkbox" name="scan-check" value="secrets" checked> secrets</label>
+                <label class="check-opt"><input type="checkbox" name="scan-check" value="malware" checked> malware</label>
+                <label class="check-opt"><input type="checkbox" name="scan-check" value="traits" checked> traits</label>
+                <label class="check-opt"><input type="checkbox" name="scan-check" value="exposure" checked> exposure</label>
+              </div>
+            </div>
+
+            <div class="flags-grid">
+              <div>
+                <label class="field-label" for="flag-min-sev"><code>-min-severity</code></label>
+                <select class="control-select" id="flag-min-sev">
+                  <option value="INFO" selected>info (shows SCOPE01/SCAN01)</option>
+                  <option value="LOW">low</option>
+                  <option value="MEDIUM">medium</option>
+                  <option value="HIGH">high</option>
+                  <option value="CRITICAL">critical</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="flag-fail-on"><code>-fail-on</code></label>
+                <select class="control-select" id="flag-fail-on">
+                  <option value="LOW">low</option>
+                  <option value="MEDIUM">medium</option>
+                  <option value="HIGH" selected>high</option>
+                  <option value="CRITICAL">critical</option>
+                  <option value="NONE">none (always exit 0)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="flag-format"><code>-format</code> Report Output</label>
+              <select class="control-select" id="flag-format">
+                <option value="text" selected>text (PowerShell CLI report)</option>
+                <option value="json">json (WinForms IPC &amp; automation schema)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Right: Windows GUI + PowerShell 7 Terminal -->
+          <div class="scanner-output">
+            <div class="win-shell-bar">
+              <div class="win-shell-tabs" role="tablist" aria-label="Windows environment view">
+                <button class="win-shell-tab" type="button" role="tab" id="shell-tab-gui" aria-selected="true">WinForms GUI</button>
+                <button class="win-shell-tab" type="button" role="tab" id="shell-tab-cli" aria-selected="false">PowerShell 7 CLI</button>
+              </div>
+              <span class="meta-note is-live" id="scan-exit-badge">exit 0</span>
+            </div>
+
+            <div class="output-bar">
+              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft)" id="scan-stats-text">0 scanned</span>
+              <span class="mono" style="font-size:0.7rem;color:#93C5FD;">WinForms → JSON IPC → starkscan.exe</span>
+            </div>
+
+            <div style="padding:10px 16px;border-bottom:1px solid var(--line);background:var(--surface);">
+              <div class="cli-cmd" id="cli-preview">PS C:\Users\Manoj&gt; .\starkscan.exe ...</div>
+            </div>
+
+            <div class="findings-feed" id="findings-feed" aria-live="polite"></div>
+
+            <div class="raw-report-wrap is-hidden" id="cli-pane">
+              <div class="ps-banner">Windows PowerShell 7.4 (Virtual Sandbox) · Copyright (C) StarkScan Runner</div>
+              <pre class="raw-report" id="raw-report" aria-label="Raw StarkScan CLI report output"></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="win-taskbar">
+          <div class="win-taskbar-apps">
+            <span class="win-task-pill">Win11 Start</span>
+            <span>Explorer: Documents\Q3-Finance-Audit</span>
+            <span>StarkScan-GUI.exe</span>
+            <span>PowerShell 7</span>
+          </div>
+          <span>Ported Go Confinement Rules · Zero Data Leaves Browser</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Virtual Windows 11 Run Gallery -->
+    <section id="verified-run" aria-labelledby="verified-heading">
+      <div class="block-head">
+        <p class="eyebrow">02 · Audited Virtual Windows 11 Pro Run</p>
+        <h2 id="verified-heading">Captured WinForms GUI &amp; PowerShell 7 Output</h2>
+        <p>Executed in the browser-simulated Windows 11 Pro (x64) sandbox across six realistic documents in <code>C:\Users\Manoj\Documents\Q3-Finance-Audit\</code>—delivering 4 scanned files, 2 scope escapes refused, 11 findings, and <code>exit code 1</code>.</p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/win11-gui.png" alt="StarkScan WinForms GUI inside Virtual Windows 11 Pro showing redacted AWS, GitHub, and Stripe findings" loading="lazy">
+          <figcaption><span>Virtual Win11 Pro · WinForms GUI &amp; Explorer Scope</span><span class="mono">exit 1 · 11 findings</span></figcaption>
+        </figure>
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/win11-powershell.png" alt="StarkScan PowerShell 7.4 CLI output showing redacted credentials, PE/COFF disguised executable, and encoded PowerShell heuristics" loading="lazy">
+          <figcaption><span>PowerShell 7.4 CLI · Text Report &amp; Secret Redaction</span><span class="mono">4 scanned · 2 blocked</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="matrix-wrap" style="margin-top:20px;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Virtual Document</th>
+              <th>Rules Triggered</th>
+              <th>Outcome &amp; Safeguard Applied</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th><code>Investor_Brief_2026.docx.exe</code></th>
+              <td><code>TRT001</code>, <code>TRT004</code> (HIGH)</td>
+              <td>Flagged double-extension lure and <code>PE/COFF</code> executable header mismatch.</td>
+            </tr>
+            <tr>
+              <th><code>Payroll_API_Keys.env</code></th>
+              <td><code>SEC001</code>, <code>SEC003</code>, <code>SEC006</code> (CRITICAL) + <code>EXP003</code>, <code>EXP005</code></td>
+              <td>AWS, GitHub, and Stripe keys caught and masked (<code>AKIA**************1W</code>) plus <code>0666</code> mode alert.</td>
+            </tr>
+            <tr>
+              <th><code>Sync_Quarterly_Report.ps1</code></th>
+              <td><code>MAL010</code>, <code>MAL012</code> (HIGH)</td>
+              <td>Detected Base64 <code>-EncodedCommand</code> obfuscation and <code>certutil</code> payload download.</td>
+            </tr>
+            <tr>
+              <th><code>System_SAM_Hardlink.txt</code></th>
+              <td><code>SCOPE02</code> (MEDIUM)</td>
+              <td>Content never read; hardlink to <code>C:\Windows\System32\config\SAM</code> blocked outside root.</td>
+            </tr>
+            <tr>
+              <th><code>Desktop_Shortcut_Escape.lnk</code></th>
+              <td><code>SCOPE01</code> (INFO)</td>
+              <td>Shortcut resolving to <code>C:\Users\Manoj\.ssh\id_rsa</code> refused before traversal.</td>
+            </tr>
+            <tr>
+              <th><code>Quarterly_Summary_2026.pdf</code></th>
+              <td>None (CLEAN)</td>
+              <td>Verified inside approved folder with zero secrets, malware, or exposure findings.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Architecture & Audit Guarantees -->
+    <section aria-labelledby="arch-heading">
+      <div class="block-head">
+        <p class="eyebrow">03 · Product Architecture &amp; Confinement Rules</p>
+        <h2 id="arch-heading">How StarkScan Guarantees Trust</h2>
+      </div>
+
+      <div class="matrix-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Guarantee / Subsystem</th>
+              <th>Implementation in <code>manojkumarpm651-hub/starkscan</code></th>
+              <th>Honest Limitation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Path &amp; Symlink Confinement</th>
+              <td><code>internal/scope/scope.go</code> resolves symlinks &amp; checks containment by path component (never string prefix), then re-stats open <code>O_RDONLY</code> file descriptors.</td>
+              <td>Enforced in-process rather than OS AppContainer sandboxing; a bug in the binary is not kernel-contained.</td>
+            </tr>
+            <tr>
+              <th>Hardlink Escape Check</th>
+              <td>Checks link count on the open handle; Windows enumerates all filenames via <code>FindFirstFileNameW</code> and blocks outside hardlinks (<code>SCOPE02</code>).</td>
+              <td>POSIX offers no inode-to-path reverse lookup without walking the filesystem (<code>SCOPE03</code> notice).</td>
+            </tr>
+            <tr>
+              <th>Literal Pre-Filters</th>
+              <td>Vectorised lowercase literal checks before running regexes deliver ~27× speedup (~0.7 ms/file), verified by <code>TestPrefiltersAcceptEveryKnownPositive</code>.</td>
+              <td>Archives (<code>.zip</code>, <code>.tar.gz</code>, <code>.7z</code>) and split/encoded secrets are not unpacked or de-obfuscated.</td>
+            </tr>
+            <tr>
+              <th>Desktop GUI Separation</th>
+              <td>Windows Forms front-end spawns the Go CLI as a separate process using temp-file JSON IPC—zero scan logic lives in the GUI.</td>
+              <td>Release binaries are unsigned; Windows SmartScreen prompts on first launch.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="padding-top:0;">
+      <span>Next: <a href="../writing/duolingo-india.html">Duolingo in India Strategy Memo →</a></span>
+      <div class="footer-links">
+        <a href="../index.html">Back to Portfolio</a>
+        <a href="northstar.html">Northstar v1 vs v2</a>
+        <a href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">StarkScan GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/chrome-motion.js"></script>
+<script src="../js/starkscan-engine.js"></script>
+<script src="../js/dossier.js"></script>
+</body>
+</html>

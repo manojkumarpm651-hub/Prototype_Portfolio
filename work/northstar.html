@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<title>Northstar v1 vs v2 — Side-by-Side Case Study · Manoj Kumar P M</title>
+<meta name="description" content="Side-by-side comparison of Old Northstar (Lovable + Make + Supabase) and Northstar Upgraded (TanStack Start + Nitro + Firebase RBAC): advantages, disadvantages, architecture, live apps, and GitHub repos.">
+<script src="../js/theme-init.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/dossier.css">
+</head>
+<body>
+<canvas id="chrome-bg-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="Primary">
+      <a class="wordmark" href="../index.html">Manoj Kumar P M</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#work" aria-current="page">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" id="menu-toggle">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-menu">
+      <ul>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a class="btn btn-primary mobile-resume" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="subpage-hero">
+    <div class="wrap">
+      <div class="mode-bar-wrap">
+        <span class="mode-meta-caption">Case Study · Multi-Mode View</span>
+        <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
+          <div class="mode-group" role="group" aria-label="Color theme">
+            <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+            <button class="mode-btn" type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          </div>
+          <span class="mode-divider" aria-hidden="true"></span>
+          <button class="mode-btn is-chrome-btn" type="button" data-toggle-chrome aria-pressed="true">
+            <span class="chrome-state-text">Chrome: On</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="breadcrumb">
+        <a href="../index.html">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>Northstar v1 vs v2</span>
+      </p>
+      <h1>Northstar: Prototype v1 vs. Upgraded Platform v2</h1>
+      <p class="subpage-lead">How a rapid 3-tier no-code care companion (Lovable + Make.com + Supabase) scaled into an auto-adaptive, adversarially tested TypeScript platform (TanStack Start + Nitro + Firebase RBAC)—with both builds live to experience side by side.</p>
+      <div class="subpage-actions">
+        <a class="btn btn-primary" href="https://northstar-navigator-guide.ai.studio/" target="_blank" rel="noopener noreferrer">Launch New Northstar (v2) ↗</a>
+        <a class="btn btn-secondary" href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Launch Old Northstar (v1) ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded" target="_blank" rel="noopener noreferrer">New GitHub Repo ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/northstar-navigator-guide" target="_blank" rel="noopener noreferrer">Old GitHub Repo ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap dossier-body">
+    <!-- 1. Side-by-Side: Advantages, Disadvantages & How They Work -->
+    <section aria-labelledby="compare-heading">
+      <div class="block-head">
+        <p class="eyebrow">01 · Side-by-Side Comparison</p>
+        <h2 id="compare-heading">Old Northstar vs. New Northstar</h2>
+        <p>Both builds uphold the exact same non-device boundary under FDA Clinical Decision Support guidance—empowering patients without diagnosing or prescribing—across two distinct engineering architectures.</p>
+      </div>
+
+      <div class="compare-grid">
+        <!-- Old Northstar -->
+        <article class="compare-col">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note">Edition v1 · Prototype</span>
+              <h3>Old Northstar (Original)</h3>
+            </div>
+            <span class="meta-note">10/10 tests</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Advantages</h4>
+              <ul>
+                <li>Built solo on a low-/no-code stack (Lovable + Make.com + Supabase) at ~$0 recurring cost—ideal for fast 0-to-1 hypothesis validation.</li>
+                <li>Deterministic emergency gate bypassed Gemini in &lt;1.4s and achieved published Lighthouse scores of 98 Performance · 96 Accessibility · 100 Best Practices · 100 SEO.</li>
+                <li>Simple visual orchestration blueprint in Make.com made webhook routing and schema debugging immediately inspectable.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Disadvantages</h4>
+              <ul>
+                <li>Make.com retains payload logs and lacks a HIPAA BAA, deliberately blocking it from any production PHI path.</li>
+                <li>Relied on a manual topic picker and shared-secret webhook auth rather than verified multi-tenant RBAC.</li>
+                <li>Lexical DB search missed synonym queries, lacked streaming SSE / audio read-aloud, and carried a flagged minor colour-contrast defect.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How Old Northstar Works</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>Lovable React UI submits patient query + manual topic selection over HTTPS.</div></li>
+              <li><span>02</span><div>Make.com webhook checks shared-secret header and runs lowercase emergency pattern routing.</div></li>
+              <li><span>03</span><div>If non-emergency, Make queries Supabase RPC for a pre-formatted <code>sources_text</code> block.</div></li>
+              <li><span>04</span><div>Gemini 3.5 Flash generates JSON reply with citation tags; Make logs and returns response.</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-secondary btn-sm" href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Try Old Northstar ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/northstar-navigator-guide" target="_blank" rel="noopener noreferrer">Open Old GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- New Northstar -->
+        <article class="compare-col is-upgraded">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note is-accent">Edition v2 · Full-Stack Platform</span>
+              <h3>New Northstar (Upgraded)</h3>
+            </div>
+            <span class="meta-note is-live">58/58 tests</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Advantages</h4>
+              <ul>
+                <li>Auto-adaptive companion infers conditions (e.g., T2D + CKD) from natural questions—eliminating manual topic pickers.</li>
+                <li>Pre-model TypeScript safety gates catch <code>911</code> red flags, <code>988</code> crises, and explicit dosing demands (e.g., amlodipine/methotrexate) in 1–3 ms before Gemini is ever called.</li>
+                <li>Includes independent Hospital Staff Portal, 2-tier Primary/Secondary Admin QA console, SSE streaming, WAV read-aloud TTS, and 14 Firestore RBAC collections verified by 17 adversarial tests.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Disadvantages</h4>
+              <ul>
+                <li>Substantially higher operational and security surface (Nitro server, Firebase rules, rate limiters, payload byte caps) requiring engineering maintenance.</li>
+                <li>Guest Mode on <code>/api/chat</code> and <code>/api/tts</code> still uses per-IP throttling without Firebase ID Token / App Check enforcement yet.</li>
+                <li>Retrieval remains weighted lexical + synonym scoring over 22 vetted guides rather than full vector search.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How New Northstar Works</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>Browser workspace posts to Nitro <code>/api/chat</code>; server enforces rate limits and 32 KB byte caps.</div></li>
+              <li><span>02</span><div>Deterministic TypeScript gates intercept <code>911</code>, <code>988</code>, and dosing queries in 1–3 ms (<code>modelBypassed: true</code>).</div></li>
+              <li><span>03</span><div>Weighted auto-topic &amp; synonym retrieval selects from 22 vetted guides; untrusted input is XML-delimited.</div></li>
+              <li><span>04</span><div><code>@google/genai</code> streams SSE replies with allowlisted citations + optional <code>/api/tts</code> WAV audio; Firestore RBAC persists care memories &amp; hospital plans.</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-primary btn-sm" href="https://northstar-navigator-guide.ai.studio/" target="_blank" rel="noopener noreferrer">Try New Northstar ↗</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded" target="_blank" rel="noopener noreferrer">Open New GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Technical Architecture Comparison Matrix -->
+    <section aria-labelledby="matrix-heading">
+      <div class="block-head">
+        <p class="eyebrow">02 · Technical Delta</p>
+        <h2 id="matrix-heading">Architecture &amp; Governance Matrix</h2>
+      </div>
+
+      <div class="matrix-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Old Northstar (v1)</th>
+              <th>New Northstar (v2)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Runtime Stack</th>
+              <td>Lovable React + Make.com webhooks + Supabase PostgreSQL</td>
+              <td>React 19 + TanStack Start + Nitro Node server + Firebase Auth &amp; Firestore</td>
+            </tr>
+            <tr>
+              <th>Pre-Model Safety Gates</th>
+              <td>Lowercase emergency route in Make (&lt;1.4s); basic scope refusal</td>
+              <td>In-process TypeScript 911 / 988 / medication-dosing gates (1–3 ms, <code>modelBypassed: true</code>)</td>
+            </tr>
+            <tr>
+              <th>UX &amp; Accessibility</th>
+              <td>Manual topic selector, JSON reply cards, Lighthouse A11y 96</td>
+              <td>Auto-adaptive SSE streaming, plain-language toggle (&le;90 words), Web Speech dictation, WAV TTS</td>
+            </tr>
+            <tr>
+              <th>Multi-Role Governance</th>
+              <td>Shared-secret webhook gate; single synthetic patient flow</td>
+              <td>14 RBAC Firestore collections: Patient, Approved Hospital Staff, Secondary Admin, Primary Admin</td>
+            </tr>
+            <tr>
+              <th>Data Privacy Controls</th>
+              <td>Data minimisation; Make payload log risk documented</td>
+              <td>Self-service Clear History (<code>CLEAR</code>) vs. Permanent Delete (<code>DELETE</code> + re-auth) preserving clinic charts</td>
+            </tr>
+            <tr>
+              <th>Verification</th>
+              <td>10/10 scenario walkthroughs + Lighthouse audit</td>
+              <td>58/58 automated checks (9 unit, 5 privacy, 4 API guards, 17 adversarial RBAC, 13 HTTP, 10 browser E2E)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Real Screenshots Side-by-Side from GitHub Repos -->
+    <section aria-labelledby="shots-heading">
+      <div class="block-head">
+        <p class="eyebrow">03 · Visual Proof from Repositories</p>
+        <h2 id="shots-heading">Live Product Screens: v1 vs v2</h2>
+        <p>Production screenshots committed directly inside <code>northstar-navigator-guide</code> and <code>NorthStar_Upgraded</code>.</p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot-card">
+          <img src="../assets/northstar-old/grounded.png" alt="Old Northstar grounded reply with citation chip" loading="lazy">
+          <figcaption><span>Old Northstar (v1) — Grounded reply &amp; trace</span><span class="mono">assets/grounded.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/northstar-new/grounded-companion.png" alt="New Northstar auto-adaptive grounded companion UI" loading="lazy">
+          <figcaption><span>New Northstar (v2) — Auto-adaptive SSE companion</span><span class="mono">assets/grounded-companion.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/northstar-old/emergency.png" alt="Old Northstar emergency safety gate" loading="lazy">
+          <figcaption><span>Old Northstar (v1) — Emergency gate (&lt;1.4s)</span><span class="mono">assets/emergency.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/northstar-new/emergency-gate.png" alt="New Northstar pre-model 911 emergency gate" loading="lazy">
+          <figcaption><span>New Northstar (v2) — Pre-model 911 gate (3 ms)</span><span class="mono">assets/emergency-gate.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/northstar-new/hospital-portal.png" alt="New Northstar independent hospital staff portal" loading="lazy">
+          <figcaption><span>New Northstar (v2) — Independent Hospital Portal</span><span class="mono">assets/hospital-portal.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/northstar-new/admin-console.png" alt="New Northstar two-tier Admin QA console" loading="lazy">
+          <figcaption><span>New Northstar (v2) — Admin QA Test Suite Console</span><span class="mono">assets/admin-console.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="padding-top:0;">
+      <span>Next case study: <a href="starkscan.html">StarkScan Virtual Security Scanner →</a></span>
+      <div class="footer-links">
+        <a href="../index.html">Back to Portfolio</a>
+        <a href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Try v1 ↗</a>
+        <a href="https://northstar-navigator-guide.ai.studio/" target="_blank" rel="noopener noreferrer">Try v2 ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/chrome-motion.js"></script>
+<script src="../js/dossier.js"></script>
+</body>
+</html>
