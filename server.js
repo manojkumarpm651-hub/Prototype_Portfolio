@@ -14,6 +14,7 @@ const PUBLIC_ROOT_FILES = new Set([
   'index.html',
   'Manoj-Kumar-PM-Resume.pdf',
   'og-image.png',
+  'favicon.ico',
 ]);
 
 const PUBLIC_DIRS = ['work/', 'writing/', 'css/', 'js/', 'assets/'];
@@ -29,6 +30,7 @@ const ALLOWED_EXTS = new Set([
   '.svg',
   '.webp',
   '.gif',
+  '.ico',
 ]);
 
 app.disable('x-powered-by');
