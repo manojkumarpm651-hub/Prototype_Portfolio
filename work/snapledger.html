@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="canonical" href="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/work/snapledger.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/work/snapledger.html">
+<meta property="og:title" content="Snap-to-Stock v1.0 vs. SnapLedger v2.1 — Side-by-Side Case Study · Manoj Kumar P M">
+<meta property="og:description" content="Side-by-side comparison of Snap-to-Stock (Lovable + Make.com + Supabase prototype) and SnapLedger v2.1 (React 19 + Express Security Middleware + GST 2.0 Guardrails + Firebase RBAC + 54/54 tests).">
+<meta property="og:image" content="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/og-image.png">
+<title>Snap-to-Stock v1.0 vs. SnapLedger v2.1 — Side-by-Side Case Study · Manoj Kumar P M</title>
+<meta name="description" content="Side-by-side comparison of Snap-to-Stock (Lovable + Make.com + Supabase prototype) and SnapLedger v2.1 (React 19 + Express Security Middleware + GST 2.0 Guardrails + Firebase RBAC + 54/54 tests).">
+<script src="../js/theme-init.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/dossier.css">
+</head>
+<body>
+<canvas id="chrome-bg-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="Primary">
+      <a class="wordmark" href="../index.html">Manoj Kumar P M</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#work" aria-current="page">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" id="menu-toggle">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-menu">
+      <ul>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#writing">Memos</a></li>
+        <li><a href="../index.html#method">Method</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a class="btn btn-primary mobile-resume" href="../Manoj-Kumar-PM-Resume.pdf" target="_blank" rel="noopener noreferrer">Download Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="subpage-hero">
+    <div class="wrap">
+      <div class="mode-bar-wrap">
+        <span class="mode-meta-caption">Case Study · 2.0 Upgrade &amp; Rename</span>
+        <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
+          <div class="mode-group" role="group" aria-label="Color theme">
+            <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+            <button class="mode-btn" type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          </div>
+          <span class="mode-divider" aria-hidden="true"></span>
+          <button class="mode-btn is-chrome-btn" type="button" data-toggle-chrome aria-pressed="true">
+            <span class="chrome-state-text">Chrome: On</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="breadcrumb">
+        <a href="../index.html">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>Snap-to-Stock v1.0 vs. SnapLedger v2.1</span>
+      </p>
+      <h1>Snap-to-Stock v1.0 → SnapLedger v2.1</h1>
+      <p class="subpage-lead">How a 3-day Vyapar feature prototype (Lovable + Make.com + Supabase) evolved and rebranded into <strong>SnapLedger</strong>—a full-stack multilingual bill scanner, GST 2.0 &amp; Weighted Average Cost verification engine, modular Express API security layer, and multi-role B2B ledger running live on Cloud Run.</p>
+      <div class="subpage-actions">
+        <a class="btn btn-primary" href="https://snapledger651-476616720929.asia-south1.run.app/" target="_blank" rel="noopener noreferrer">Launch SnapLedger (v2.1) ↗</a>
+        <a class="btn btn-secondary" href="https://bill-to-stock-swift.lovable.app/" target="_blank" rel="noopener noreferrer">Launch Snap-to-Stock (v1.0) ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/SnapLedger" target="_blank" rel="noopener noreferrer">SnapLedger Repo ↗</a>
+        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/bill-to-stock-swift" target="_blank" rel="noopener noreferrer">Original v1.0 Repo ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/PRD.md" target="_blank" rel="noopener noreferrer">Product PRD ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/PRODUCT_MANAGER_REPORT.md" target="_blank" rel="noopener noreferrer">PM Report ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap dossier-body">
+    <!-- 1. Side-by-Side: Advantages, Disadvantages & How They Work -->
+    <section aria-labelledby="compare-heading">
+      <div class="block-head">
+        <p class="eyebrow">01 · Side-by-Side Evolution</p>
+        <h2 id="compare-heading">Snap-to-Stock (v1.0) vs. SnapLedger (v2.1)</h2>
+        <p>Both versions follow the same core PM invariant—<em>"AI reads messy pixels; deterministic code owns every rupee and tax rule"</em>—across two completely different product scopes and architectures.</p>
+      </div>
+
+      <div class="compare-grid">
+        <!-- Old Snap-to-Stock v1.0 -->
+        <article class="compare-col">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note">Edition v1.0 · Original Prototype</span>
+              <h3>Snap-to-Stock</h3>
+            </div>
+            <span class="meta-note">bill-to-stock-swift</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Advantages</h4>
+              <ul>
+                <li>Shipped fast in 3 days on Lovable + Make.com + Supabase to validate collapsing 80–120 manual distributor bill taps into one Gemini Flash call.</li>
+                <li>De-risked silent GST hallucination early—prompt rule forbidding unprinted GST paired with a <code>0.85</code> confidence gate and split-screen review.</li>
+                <li>Simple visual Make.com blueprint (<code>Bill webhook → Gemini → ReplyJSON</code>) allowed rapid prompt iteration without maintaining a Node server.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Disadvantages</h4>
+              <ul>
+                <li>English-only single-tenant flow backed by free-tier Gemini via Make.com webhooks, with daily request caps and third-party payload transit.</li>
+                <li>Static GST slab checks only—no date-aware GST 2.0 rules, Mod-36 GSTIN verification, CGST/SGST vs. IGST split, or pack-to-base WAC costing.</li>
+                <li>No multi-role staff approval queue, bank/UPI statement reconciliation, grounded ledger Q&amp;A, or automated unit test suite.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How Snap-to-Stock (v1.0) Works</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>Lovable React UI captures a bill photo and POSTs base64 image data to a Make.com Custom Webhook.</div></li>
+              <li><span>02</span><div>Make invokes Gemini 3.5 Flash via HTTP and parses extracted JSON line items with per-line confidence.</div></li>
+              <li><span>03</span><div>Client checks basic line math, static GST slabs, and flags lines below <code>0.85</code> confidence for manual confirmation.</div></li>
+              <li><span>04</span><div>Split-screen review lets the shopkeeper verify totals and commit approved lines directly to Supabase.</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-secondary btn-sm" href="https://bill-to-stock-swift.lovable.app/" target="_blank" rel="noopener noreferrer">Try Snap-to-Stock v1.0 ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/bill-to-stock-swift" target="_blank" rel="noopener noreferrer">Open v1.0 GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- New SnapLedger v2.0 -->
+        <article class="compare-col is-upgraded" data-tone="peach">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note is-accent">Edition v2.1 · Production Live Platform</span>
+              <h3>SnapLedger (v2.1 Upgrade)</h3>
+            </div>
+            <span class="meta-note is-live">54/54 tests passing</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Advantages</h4>
+              <ul>
+                <li>Full-stack TypeScript platform (React 19 + modular Express 4 <code>apiSecurity.ts</code> middleware + Cloud Run) keeping <code>GEMINI_API_KEY</code> strictly server-side with HMAC-SHA256 session tokens and <code>store: false</code>.</li>
+                <li>10 Indian language UI + bill translation (preserving printed <code>original_item_name</code>), GST e-Invoice QR decoding (<code>jsqr</code>), and client-side Vendor Memory RAG (top 30 SKUs + 15 vendor rules).</li>
+                <li>Deterministic GST 2.0 &amp; accounting engine: Mod-36 GSTIN checksums, Sep-2025 slab cutover, WAC inventory costing, <code>₹2.00</code> math blocker, Price Variance alerts, Tranche UPI Khata, Bank CSV auto-match, PBKDF2 PIN Lock, contract-tested API bounds, and B2B Firebase RBAC.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Disadvantages</h4>
+              <ul>
+                <li>Richer dual-mode workspace (Solo Shop + 2–25 staff Company with GST scales, RBAC, and PIN lock) introduces higher operational surface area than the 3-screen v1 prototype.</li>
+                <li>Bank/UPI reconciliation relies on uploaded CSV statements rather than live Account Aggregator / open-banking API credentials (deliberate zero-credential scope choice).</li>
+                <li>GSTR-2B portal JSON matching and offline IndexedDB background upload queueing remain scoped for the v3 roadmap.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How SnapLedger (v2.1) Works</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>User chooses <strong>Solo Shop</strong> (zero corporate GST/TDS overhead) or <strong>Small Company</strong> (Admin/Employee RBAC + 3 GST schemes).</div></li>
+              <li><span>02</span><div>Capture retrieves top 30 SKUs &amp; 15 vendor rules locally (<code>rag.ts</code>) and sends photo/PDF/QR hints to signed Express <code>/api/extract-bill</code>.</div></li>
+              <li><span>03</span><div>TypeScript (<code>guardrails.ts</code>) enforces Mod-36 GSTIN, GST 2.0 slabs, CGST/IGST splits, TDS/TCS, and locks confirmation if mismatch &gt; <code>₹2.00</code>.</div></li>
+              <li><span>04</span><div>Commit atomically updates WAC stock (or queues employee bills for Admin approval), logs append-only audit trails, and powers Bank CSV recon &amp; <em>Ask My Ledger</em>.</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-primary btn-sm" href="https://snapledger651-476616720929.asia-south1.run.app/" target="_blank" rel="noopener noreferrer">Try SnapLedger v2.1 ↗</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/SnapLedger" target="_blank" rel="noopener noreferrer">Open SnapLedger GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Technical Architecture & Governance Matrix -->
+    <section aria-labelledby="matrix-heading">
+      <div class="block-head">
+        <p class="eyebrow">02 · Technical Delta</p>
+        <h2 id="matrix-heading">v1.0 Prototype vs. v2.1 Architecture Matrix</h2>
+      </div>
+
+      <div class="matrix-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Snap-to-Stock (v1.0)</th>
+              <th>SnapLedger (v2.1 Upgrade)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Identity &amp; Runtime Stack</th>
+              <td>Lovable TanStack Start prototype + Make.com webhook + Supabase PostgreSQL</td>
+              <td>React 19 + Vite 6 + Tailwind v4 + Express 4 Node 22 proxy + Firebase Auth &amp; Firestore + Workbox PWA</td>
+            </tr>
+            <tr>
+              <th>AI Extraction &amp; Language</th>
+              <td>English-only single HTTP call to Gemini 3.5 Flash (<code>free tier</code>) via Make.com</td>
+              <td><code>@google/genai</code> (<code>store: false</code>) with 10-language UI/translation, <code>jsqr</code> e-Invoice QR parse, and Vendor Memory RAG hints</td>
+            </tr>
+            <tr>
+              <th>Math &amp; Tax Guardrails</th>
+              <td>Basic arithmetic reconciliation + static slab check + <code>0.85</code> confidence flag</td>
+              <td>GST 2.0 date-aware slabs (<code>2025-09-22</code>), Mod-36 GSTIN, Sec 170 round-off, Sec 10 Composition, TDS/TCS, MSME 43B(h), and <code>₹2.00</code> confirmation lock</td>
+            </tr>
+            <tr>
+              <th>Inventory &amp; Cashflow</th>
+              <td>Single-screen confirmation appending line quantities into Supabase table</td>
+              <td>Pack multiplier &amp; Weighted Average Cost (WAC), Rate Hike/Drop variance alerts, Tranche Payments, <code>upi://pay</code> deep-links, Credit Notes, Bank/UPI CSV scoring, formula-safe CSV/JSON exports, adaptive Phone/Tablet/Desktop shell (<code>displayMode.ts</code>), and grounded <em>Ask My Ledger</em></td>
+            </tr>
+            <tr>
+              <th>Security &amp; Multi-Role</th>
+              <td>Single workspace; shared prototype webhook URL; accepted residual key/data risks</td>
+              <td>4-Tier Security: PBKDF2 Workspace PIN Lock, verified email personal cloud, Multi-Tenant Company RBAC + Strict Staff Code Join Lock + append-only audit logs, and HMAC-SHA256 <code>/api/*</code> session tokens</td>
+            </tr>
+            <tr>
+              <th>Testing &amp; Verification</th>
+              <td>De-risk adversarial handwritten PC-parts bill test + live Lovable walkthrough</td>
+              <td><strong>54/54 deterministic unit, contract &amp; security tests</strong> (<code>contracts.test.ts</code>, <code>displayMode.test.ts</code>, <code>navigation.test.ts</code>, <code>apiSecurity</code>), ESLint Firebase Security Rules audit, and live Cloud Run verification</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Real Screenshots Side-by-Side from Both Live Apps -->
+    <section aria-labelledby="shots-heading">
+      <div class="block-head">
+        <p class="eyebrow">03 · Visual Proof from Live Deployments</p>
+        <h2 id="shots-heading">Live Product Screens: v1.0 vs. v2.1</h2>
+        <p>Captured directly from the live v1 prototype (<code>bill-to-stock-swift.lovable.app</code>) and upgraded v2.1 production platform (<code>snapledger651-476616720929.asia-south1.run.app</code>).</p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot-card">
+          <img src="../assets/snap-to-stock-old/home.png" alt="Snap-to-Stock v1.0 single-screen launch entry" loading="lazy">
+          <figcaption><span>v1.0 — Minimal Scan Launcher</span><span class="mono">snap-to-stock-old/home.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/snapledger-new/portal.png" alt="SnapLedger v2.1 dual-mode portal choosing Solo Shop vs Small Company 2-25 staff" loading="lazy">
+          <figcaption><span>v2.1 — Dual-Mode Portal &amp; 10-Lang Gate</span><span class="mono">snapledger-new/portal.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/snap-to-stock-old/capture.png" alt="Snap-to-Stock v1.0 basic capture upload box" loading="lazy">
+          <figcaption><span>v1.0 — Single-Frame Upload Capture</span><span class="mono">snap-to-stock-old/capture.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/snapledger-new/capture.png" alt="SnapLedger v2.1 dashboard with Supplier Udhar, Low Stock alerts, multilingual bill scanner" loading="lazy">
+          <figcaption><span>v2.1 — Adaptive Shell &amp; Bill Scanner</span><span class="mono">snapledger-new/capture.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/snap-to-stock-old/manual.png" alt="Snap-to-Stock v1.0 manual item entry form" loading="lazy">
+          <figcaption><span>v1.0 — Basic Manual Line Entry</span><span class="mono">snap-to-stock-old/manual.png</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/snapledger-new/review.png" alt="SnapLedger v2.1 Hindi-to-English translated bill with side-by-side verification and reconciled status" loading="lazy">
+          <figcaption><span>v2.1 — Hindi→English Math Review</span><span class="mono">snapledger-new/review.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. Product & Engineering Documentation -->
+    <section aria-labelledby="docs-heading">
+      <div class="block-head">
+        <p class="eyebrow">04 · Product &amp; Engineering Documents</p>
+        <h2 id="docs-heading">PRDs, Technical Architecture &amp; Security Specs</h2>
+        <p>Full product management and engineering documentation suite shipped inside <code>manojkumarpm651-hub/SnapLedger</code>.</p>
+      </div>
+
+      <div class="doc-link-grid" data-tone="peach">
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/PRD.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Product Spec</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Product Requirements Document (v2.1)</div>
+            <p class="doc-card-desc">Live Production V2.1 spec covering Solo Shop vs. Company RBAC, GST 2.0 rules, and 54/54 test metrics.</p>
+          </div>
+          <span class="doc-card-path">docs/PRD.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/PRODUCT_MANAGER_REPORT.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">PM Retrospective</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Product Manager Report</div>
+            <p class="doc-card-desc">Scope evolution from Snap-to-Stock to SnapLedger, pricing/adoption trade-offs, and roadmap.</p>
+          </div>
+          <span class="doc-card-path">docs/PRODUCT_MANAGER_REPORT.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/TECHNICAL_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Architecture</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Technical Architecture</div>
+            <p class="doc-card-desc">React 19 frontend, Express apiSecurity middleware, WAC ledger math, and Firestore sync model.</p>
+          </div>
+          <span class="doc-card-path">docs/TECHNICAL_ARCHITECTURE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/SECURITY_AND_ACCESS_PLAN.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Security</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Security &amp; Access Plan</div>
+            <p class="doc-card-desc">HMAC-SHA256 API sessions, PBKDF2 PIN hashing, Strict Staff Code locks, and Firestore RBAC rules.</p>
+          </div>
+          <span class="doc-card-path">docs/SECURITY_AND_ACCESS_PLAN.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/INTERFACE_SPECIFICATION.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">API &amp; UI</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Interface Specification</div>
+            <p class="doc-card-desc">Shared API request/response contracts verified by deterministic contract tests.</p>
+          </div>
+          <span class="doc-card-path">docs/INTERFACE_SPECIFICATION.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/TEST_PLAN.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">QA Strategy</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Test Plan &amp; Suite Breakdown</div>
+            <p class="doc-card-desc">Verification criteria across all 54 unit, contract, navigation, and security test cases.</p>
+          </div>
+          <span class="doc-card-path">docs/TEST_PLAN.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/BUILDABLE_TASKS.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Delivery</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Buildable Tasks Breakdown</div>
+            <p class="doc-card-desc">Milestone task decomposition across OCR, guardrails, RBAC, and Cloud Run deployment.</p>
+          </div>
+          <span class="doc-card-path">docs/BUILDABLE_TASKS.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/USER_GUIDES.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Operations</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">User Guides &amp; Onboarding</div>
+            <p class="doc-card-desc">Solo Shop &amp; Company Admin/Employee workflows across 10 languages and UPI Khata.</p>
+          </div>
+          <span class="doc-card-path">docs/USER_GUIDES.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/SnapLedger/blob/main/docs/USAGE_AND_REQUIREMENTS.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Prerequisites</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Usage Guide &amp; Requirements</div>
+            <p class="doc-card-desc">Device, OS, Chromium/Safari prerequisites, Local vs. Cloud Run deployment, and reference manual.</p>
+          </div>
+          <span class="doc-card-path">docs/USAGE_AND_REQUIREMENTS.md</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="padding-top:0;">
+      <span>Next case study: <a href="starkscan.html">StarkScan · Live App &amp; Roadmap →</a></span>
+      <div class="footer-links">
+        <a href="../index.html">Back to Portfolio</a>
+        <a href="northstar.html">Northstar v1 vs v2</a>
+        <a href="https://bill-to-stock-swift.lovable.app/" target="_blank" rel="noopener noreferrer">Try v1.0 ↗</a>
+        <a href="https://snapledger651-476616720929.asia-south1.run.app/" target="_blank" rel="noopener noreferrer">Try v2.1 ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/chrome-motion.js"></script>
+<script src="../js/dossier.js"></script>
+</body>
+</html>

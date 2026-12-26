@@ -10,11 +10,11 @@
 <link rel="canonical" href="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/work/starkscan.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/work/starkscan.html">
-<meta property="og:title" content="StarkScan — Virtual Scanner &amp; Case Study · Manoj Kumar P M">
-<meta property="og:description" content="Run StarkScan virtually in the browser using real confinement gate, secret redaction, malware, trait, and exposure rules from GitHub.">
+<meta property="og:title" content="StarkScan — Live Security &amp; SBOM Platform Case Study · Manoj Kumar P M">
+<meta property="og:description" content="Explore StarkScan live in working condition at starkscan.ai.studio with test scan screenshots, CycloneDX SBOM &amp; YARA results, App Firewall, and its Go CLI to cross-platform TypeScript roadmap.">
 <meta property="og:image" content="https://manojkumarpm651-hub.github.io/Prototype_Portfolio/og-image.png">
-<title>StarkScan — Virtual Scanner &amp; Case Study · Manoj Kumar P M</title>
-<meta name="description" content="Run StarkScan virtually in the browser using real confinement gate, secret redaction, malware, trait, and exposure rules from GitHub.">
+<title>StarkScan — Live Security &amp; SBOM Platform Case Study · Manoj Kumar P M</title>
+<meta name="description" content="Explore StarkScan live in working condition at starkscan.ai.studio with test scan screenshots, CycloneDX SBOM &amp; YARA results, App Firewall, and its Go CLI to cross-platform TypeScript roadmap.">
 <script src="../js/theme-init.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +62,7 @@
   <section class="subpage-hero">
     <div class="wrap">
       <div class="mode-bar-wrap">
-        <span class="mode-meta-caption">Virtual Sandbox · Multi-Mode View</span>
+        <span class="mode-meta-caption">Live Product Case Study · Multi-Mode View</span>
         <div class="mode-dock" role="toolbar" aria-label="Appearance and backdrop controls">
           <div class="mode-group" role="group" aria-label="Color theme">
             <button class="mode-btn" type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
@@ -82,186 +82,52 @@
         <span aria-hidden="true">/</span>
         <span>StarkScan</span>
       </p>
-      <h1>StarkScan: Virtual Windows 11 &amp; Go Security Lab</h1>
-      <p class="subpage-lead">A zero-dependency Go security scanner engineered around an unbreakable trust promise: inspect only your chosen folders, block symlinks and hardlinks that escape scope, and automatically redact secrets before any report leaves disk—demonstrated live in a browser-simulated Windows 11 Pro sandbox.</p>
+      <h1>StarkScan: Confined Security, YARA &amp; SBOM Platform</h1>
+      <p class="subpage-lead">Started on a roadmap from a zero-dependency Go CLI focused on folder confinement and secret masking into today's <strong>StarkScan</strong>—live at <a href="https://starkscan.ai.studio/" target="_blank" rel="noopener noreferrer" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px;">starkscan.ai.studio</a> as a zero-upload TypeScript security &amp; CycloneDX SBOM Offline PWA, Bun Windows <code>.exe</code> (+ Downloads Guard), and Capacitor Android APK verified by 46/46 tests and GitHub Actions CI.</p>
       <div class="subpage-actions">
-        <a class="btn btn-primary" href="#starkscan-workbench">Launch Virtual Win11 Lab ↓</a>
-        <a class="btn btn-secondary" href="#verified-run">View Audited Run ↓</a>
+        <a class="btn btn-primary" href="https://starkscan.ai.studio/" target="_blank" rel="noopener noreferrer">Launch Live StarkScan ↗</a>
+        <a class="btn btn-secondary" href="#live-run">Live App Screens &amp; Test Run ↓</a>
+        <a class="btn btn-secondary" href="#compare-roadmap">Go CLI → Platform Roadmap ↓</a>
         <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">Open GitHub Repo ↗</a>
-        <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/packaging/LIMITATIONS.txt" target="_blank" rel="noopener noreferrer">Known Limitations ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/PRD.md" target="_blank" rel="noopener noreferrer">Product PRD ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/SECURITY_AND_ACCESS_PLAN.md" target="_blank" rel="noopener noreferrer">Security Plan ↗</a>
       </div>
     </div>
   </section>
 
   <div class="wrap dossier-body">
-    <!-- Interactive Virtual StarkScan Workbench -->
-    <section aria-labelledby="workbench-heading">
+    <!-- 1. Live Web App Run & Verified Test Data Screenshots -->
+    <section id="live-run" aria-labelledby="live-run-heading">
       <div class="block-head">
-        <p class="eyebrow">01 · Browser-Simulated Windows 11 Pro + PowerShell 7.4</p>
-        <h2 id="workbench-heading">Run StarkScan Live in Your Browser</h2>
-        <p>Select a virtual Windows or POSIX workspace below, or edit any file path, payload, or shortcut target. The browser sandbox runs StarkScan's ported Go detection regexes, <code>Redact()</code> masking, path confinement refusals (<code>SCOPE01</code>/<code>SCOPE02</code>), and CLI exit codes in real time.</p>
-      </div>
-
-      <div class="scanner-shell" id="starkscan-workbench">
-        <div class="win-titlebar">
-          <div class="win-title-left">
-            <svg class="win-logo" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-              <rect x="1" y="1" width="6.5" height="6.5" rx="0.6"/>
-              <rect x="8.5" y="1" width="6.5" height="6.5" rx="0.6"/>
-              <rect x="1" y="8.5" width="6.5" height="6.5" rx="0.6"/>
-              <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="0.6"/>
-            </svg>
-            <span>StarkScan Desktop · Virtual Windows 11 Pro (x64)</span>
-          </div>
-          <div class="win-title-right">
-            <span class="win-env-badge">Browser-Simulated WinForms + CLI</span>
-            <span class="win-controls" aria-hidden="true">
-              <span class="win-ctrl-btn">—</span>
-              <span class="win-ctrl-btn">□</span>
-              <span class="win-ctrl-btn">×</span>
-            </span>
-          </div>
-        </div>
-
-        <div class="scanner-toolbar">
-          <div class="scanner-presets" role="group" aria-label="Virtual workspace presets">
-            <button class="filter-btn" type="button" data-preset="windows-docs" aria-pressed="true">Windows 11 Docs</button>
-            <button class="filter-btn" type="button" data-preset="repo-leak" aria-pressed="false">Leaked Repo + Symlink</button>
-            <button class="filter-btn" type="button" data-preset="downloads-triage" aria-pressed="false">Downloads + EICAR</button>
-            <button class="filter-btn" type="button" data-preset="clean-tree" aria-pressed="false">Clean Tree + 64 MiB</button>
-          </div>
-          <div class="action-group">
-            <button class="btn btn-secondary btn-sm" type="button" id="add-vfile-btn">+ Add Virtual Doc</button>
-            <button class="btn btn-primary btn-sm" type="button" id="run-starkscan-btn">Run starkscan.exe</button>
-          </div>
-        </div>
-
-        <div class="scanner-grid">
-          <!-- Left: Windows Explorer Scope & Virtual Filesystem -->
-          <div class="scanner-inputs">
-            <div>
-              <span class="field-label">Windows Explorer · Approved Scope Folder</span>
-              <div class="win-addressbar" id="win-address-bar">THIS PC &gt; C:\Users\Manoj\Documents\Q3-Finance-Audit</div>
-            </div>
-
-            <div>
-              <span class="field-label">Documents Inside Scope (Click to Inspect or Edit)</span>
-              <div class="vfile-list" id="vfile-list"></div>
-            </div>
-
-            <div>
-              <label class="field-label" for="vfile-path">Document Path</label>
-              <input class="control-input mono" id="vfile-path" type="text">
-            </div>
-
-            <div>
-              <label class="field-label" for="vfile-symlink">Optional Shortcut / Link Target (test <code>SCOPE01</code> escape refusal)</label>
-              <input class="control-input mono" id="vfile-symlink" type="text" placeholder="Leave blank for regular file, e.g. C:\Users\Manoj\.ssh\id_rsa">
-            </div>
-
-            <div>
-              <label class="field-label" for="vfile-content">Document Payload</label>
-              <textarea class="control-textarea" id="vfile-content"></textarea>
-            </div>
-
-            <div>
-              <span class="field-label"><code>-checks</code> Engines</span>
-              <div class="checks-row">
-                <label class="check-opt"><input type="checkbox" name="scan-check" value="secrets" checked> secrets</label>
-                <label class="check-opt"><input type="checkbox" name="scan-check" value="malware" checked> malware</label>
-                <label class="check-opt"><input type="checkbox" name="scan-check" value="traits" checked> traits</label>
-                <label class="check-opt"><input type="checkbox" name="scan-check" value="exposure" checked> exposure</label>
-              </div>
-            </div>
-
-            <div class="flags-grid">
-              <div>
-                <label class="field-label" for="flag-min-sev"><code>-min-severity</code></label>
-                <select class="control-select" id="flag-min-sev">
-                  <option value="INFO" selected>info (shows SCOPE01/SCAN01)</option>
-                  <option value="LOW">low</option>
-                  <option value="MEDIUM">medium</option>
-                  <option value="HIGH">high</option>
-                  <option value="CRITICAL">critical</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="flag-fail-on"><code>-fail-on</code></label>
-                <select class="control-select" id="flag-fail-on">
-                  <option value="LOW">low</option>
-                  <option value="MEDIUM">medium</option>
-                  <option value="HIGH" selected>high</option>
-                  <option value="CRITICAL">critical</option>
-                  <option value="NONE">none (always exit 0)</option>
-                </select>
-              </div>
-            </div>
-
-            <div>
-              <label class="field-label" for="flag-format"><code>-format</code> Report Output</label>
-              <select class="control-select" id="flag-format">
-                <option value="text" selected>text (PowerShell CLI report)</option>
-                <option value="json">json (WinForms IPC &amp; automation schema)</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Right: Windows GUI + PowerShell 7 Terminal -->
-          <div class="scanner-output">
-            <div class="win-shell-bar">
-              <div class="win-shell-tabs" role="tablist" aria-label="Windows environment view">
-                <button class="win-shell-tab" type="button" role="tab" id="shell-tab-gui" aria-selected="true">WinForms GUI</button>
-                <button class="win-shell-tab" type="button" role="tab" id="shell-tab-cli" aria-selected="false">PowerShell 7 CLI</button>
-              </div>
-              <span class="meta-note is-live" id="scan-exit-badge">exit 0</span>
-            </div>
-
-            <div class="output-bar">
-              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft)" id="scan-stats-text">0 scanned</span>
-              <span class="mono" style="font-size:0.7rem;color:#93C5FD;">WinForms → JSON IPC → starkscan.exe</span>
-            </div>
-
-            <div style="padding:10px 16px;border-bottom:1px solid var(--line);background:var(--surface);">
-              <div class="cli-cmd" id="cli-preview">PS C:\Users\Manoj&gt; .\starkscan.exe ...</div>
-            </div>
-
-            <div class="findings-feed" id="findings-feed" aria-live="polite"></div>
-
-            <div class="raw-report-wrap is-hidden" id="cli-pane">
-              <div class="ps-banner">Windows PowerShell 7.4 (Virtual Sandbox) · Copyright (C) StarkScan Runner</div>
-              <pre class="raw-report" id="raw-report" aria-label="Raw StarkScan CLI report output"></pre>
-            </div>
-          </div>
-        </div>
-
-        <div class="win-taskbar">
-          <div class="win-taskbar-apps">
-            <span class="win-task-pill">Win11 Start</span>
-            <span>Explorer: Documents\Q3-Finance-Audit</span>
-            <span>StarkScan-GUI.exe</span>
-            <span>PowerShell 7</span>
-          </div>
-          <span>Ported Go Confinement Rules · Zero Data Leaves Browser</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Verified Virtual Windows 11 Run Gallery -->
-    <section id="verified-run" aria-labelledby="verified-heading">
-      <div class="block-head">
-        <p class="eyebrow">02 · Audited Virtual Windows 11 Pro Run</p>
-        <h2 id="verified-heading">Captured WinForms GUI &amp; PowerShell 7 Output</h2>
-        <p>Executed in the browser-simulated Windows 11 Pro (x64) sandbox across six realistic documents in <code>C:\Users\Manoj\Documents\Q3-Finance-Audit\</code>—delivering 4 scanned files, 2 scope escapes refused, 11 findings, and <code>exit code 1</code>.</p>
+        <p class="eyebrow">01 · Live Production App Run (starkscan.ai.studio)</p>
+        <h2 id="live-run-heading">Working Web App &amp; Audited Test-Data Scan</h2>
+        <p>Captured directly from the live deployment at <code>https://starkscan.ai.studio/</code> after running 5 synthetic test fixtures locally in browser memory—completing in <code>634 ms</code> with zero server file uploads, <strong>11 findings</strong> (2 Critical, 9 High), <strong>3 CycloneDX SBOM packages</strong>, <code>50,000</code> threat signatures, and all 4 Application Firewall shields enforced.</p>
       </div>
 
       <div class="shot-grid">
         <figure class="shot-card is-dark">
-          <img src="../assets/starkscan/win11-gui.png" alt="StarkScan WinForms GUI inside Virtual Windows 11 Pro showing redacted AWS, GitHub, and Stripe findings" loading="lazy">
-          <figcaption><span>Virtual Win11 Pro · WinForms GUI &amp; Explorer Scope</span><span class="mono">exit 1 · 11 findings</span></figcaption>
+          <img src="../assets/starkscan/scanner-loaded.png" alt="Live StarkScan Scanner view staged with 5 local synthetic test targets under Balanced 5-engine mode and App Firewall protection" loading="lazy">
+          <figcaption><span>Live Scanner — 5 Test Files Staged Locally</span><span class="mono">5 targets · 0 uploads</span></figcaption>
         </figure>
         <figure class="shot-card is-dark">
-          <img src="../assets/starkscan/win11-powershell.png" alt="StarkScan PowerShell 7.4 CLI output showing redacted credentials, PE/COFF disguised executable, and encoded PowerShell heuristics" loading="lazy">
-          <figcaption><span>PowerShell 7.4 CLI · Text Report &amp; Secret Redaction</span><span class="mono">4 scanned · 2 blocked</span></figcaption>
+          <img src="../assets/starkscan/results-findings.png" alt="Live StarkScan Scan Results dashboard showing 5 files scanned in 634ms, 11 findings (2 critical, 9 high), and 3 SBOM packages" loading="lazy">
+          <figcaption><span>Live Results — 11 Findings &amp; Severity Mix</span><span class="mono">634 ms · 2 crit · 9 high</span></figcaption>
+        </figure>
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/finding-detail.png" alt="Live StarkScan Finding Detail view for SEC001 AWS access key showing head-4 tail-2 redacted evidence and remediation guidance" loading="lazy">
+          <figcaption><span>Finding Detail (SEC001) — Masked Secret Evidence</span><span class="mono">AKIA************RT</span></figcaption>
+        </figure>
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/results-sbom.png" alt="Live StarkScan CycloneDX v1.5 JSON SBOM output listing npm packages with Package URL identifiers" loading="lazy">
+          <figcaption><span>CycloneDX v1.5 SBOM — Dependency Graph</span><span class="mono">3 PURL packages exported</span></figcaption>
+        </figure>
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/app-firewall.png" alt="Live StarkScan Application Firewall dashboard showing active WAF, rate limiter, zip-bomb cap, and CSP egress protection" loading="lazy">
+          <figcaption><span>App Firewall — 4 Enforced Runtime Shields</span><span class="mono">500-file / 64 MB / 50x caps</span></figcaption>
+        </figure>
+        <figure class="shot-card is-dark">
+          <img src="../assets/starkscan/definitions.png" alt="Live StarkScan Threat Definitions and SHA-256 Hash Tool displaying 50,000 signatures, YARA rules, and local digest calculator" loading="lazy">
+          <figcaption><span>Threat Definitions — 50k Signatures &amp; YARA</span><span class="mono">MAL001 + MAL019 + SHA-256</span></figcaption>
         </figure>
       </div>
 
@@ -269,86 +135,261 @@
         <table class="matrix-table">
           <thead>
             <tr>
-              <th>Virtual Document</th>
-              <th>Rules Triggered</th>
-              <th>Outcome &amp; Safeguard Applied</th>
+              <th>Synthetic Test Fixture</th>
+              <th>Engine &amp; Rule IDs Triggered</th>
+              <th>Verified Live Output on starkscan.ai.studio</th>
             </tr>
           </thead>
           <tbody>
             <tr>
+              <th><code>payroll_api_test.env</code></th>
+              <td><code>SEC001</code>, <code>SEC008</code> (CRITICAL)</td>
+              <td>Detected AWS access key ID and RSA private key header; masked secret in-place (<code>AKIA************RT</code>) with rotation remediation.</td>
+            </tr>
+            <tr>
               <th><code>Investor_Brief_2026.docx.exe</code></th>
-              <td><code>TRT001</code>, <code>TRT004</code> (HIGH)</td>
-              <td>Flagged double-extension lure and <code>PE/COFF</code> executable header mismatch.</td>
+              <td><code>TRT001</code> (HIGH)</td>
+              <td>Flagged executable binary disguised with a double document extension inside local scan scope.</td>
             </tr>
             <tr>
-              <th><code>Payroll_API_Keys.env</code></th>
-              <td><code>SEC001</code>, <code>SEC003</code>, <code>SEC006</code> (CRITICAL) + <code>EXP003</code>, <code>EXP005</code></td>
-              <td>AWS, GitHub, and Stripe keys caught and masked (<code>AKIA**************1W</code>) plus <code>0666</code> mode alert.</td>
-            </tr>
-            <tr>
-              <th><code>Sync_Quarterly_Report.ps1</code></th>
+              <th><code>deploy_sync.ps1</code></th>
               <td><code>MAL010</code>, <code>MAL012</code> (HIGH)</td>
-              <td>Detected Base64 <code>-EncodedCommand</code> obfuscation and <code>certutil</code> payload download.</td>
+              <td>Caught Base64 <code>-EncodedCommand</code> PowerShell invocation and living-off-the-land <code>certutil</code> download cradle.</td>
             </tr>
             <tr>
-              <th><code>System_SAM_Hardlink.txt</code></th>
-              <td><code>SCOPE02</code> (MEDIUM)</td>
-              <td>Content never read; hardlink to <code>C:\Windows\System32\config\SAM</code> blocked outside root.</td>
+              <th><code>eicar_test.txt</code></th>
+              <td><code>MAL003</code> (HIGH)</td>
+              <td>Matched standard EICAR antivirus test string purely in local browser memory with zero network transfer.</td>
             </tr>
             <tr>
-              <th><code>Desktop_Shortcut_Escape.lnk</code></th>
-              <td><code>SCOPE01</code> (INFO)</td>
-              <td>Shortcut resolving to <code>C:\Users\Manoj\.ssh\id_rsa</code> refused before traversal.</td>
-            </tr>
-            <tr>
-              <th><code>Quarterly_Summary_2026.pdf</code></th>
-              <td>None (CLEAN)</td>
-              <td>Verified inside approved folder with zero secrets, malware, or exposure findings.</td>
+              <th><code>package.json</code></th>
+              <td><code>DEP001</code> (HIGH) + SBOM</td>
+              <td>Flagged known CVEs on <code>express@4.18.2</code> and <code>lodash@4.17.20</code> alongside <code>fflate@0.8.4</code> in exported CycloneDX v1.5 JSON.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- Architecture & Audit Guarantees -->
-    <section aria-labelledby="arch-heading">
+    <!-- 2. Product & Architecture Roadmap: Initial Go CLI -> Current StarkScan -->
+    <section id="compare-roadmap" aria-labelledby="compare-heading">
       <div class="block-head">
-        <p class="eyebrow">03 · Product Architecture &amp; Confinement Rules</p>
-        <h2 id="arch-heading">How StarkScan Guarantees Trust</h2>
+        <p class="eyebrow">02 · Architecture Roadmap</p>
+        <h2 id="compare-heading">From Go CLI Baseline to Cross-Platform StarkScan</h2>
+        <p>How StarkScan evolved from its initial zero-dependency Go CLI into a full-stack web, Windows desktop, and Android scanner—preserving strict folder confinement (<code>SCOPE01–03</code>) and automatic secret masking throughout.</p>
       </div>
 
-      <div class="matrix-wrap">
+      <div class="compare-grid">
+        <!-- Initial Go CLI -->
+        <article class="compare-col">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note">Initial Baseline · Go CLI &amp; WinForms</span>
+              <h3>Go CLI Foundation</h3>
+            </div>
+            <span class="meta-note">Zero Dependencies</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Strengths Preserved</h4>
+              <ul>
+                <li>Zero third-party Go dependencies running at ~0.7 ms/file via vectorised lowercase literal pre-filters (~27× regex speedup).</li>
+                <li>Deterministic path-component confinement (<code>internal/scope/scope.go</code>) plus Windows <code>FindFirstFileNameW</code> hardlink checks (<code>SCOPE02</code>).</li>
+                <li>Clean process separation: WinForms GUI invoked <code>starkscan.exe</code> via temp-file JSON IPC without embedding scan rules in UI code.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Gaps That Shaped the Roadmap</h4>
+              <ul>
+                <li>Could not inspect archives (<code>.zip</code>, <code>.whl</code>), Android APKs, custom YARA signatures, or dependency CVE SBOMs.</li>
+                <li>Windows &amp; POSIX desktop-only; no offline PWA, mobile APK support, command palette, or cloud telemetry pseudonymization.</li>
+                <li>POSIX targets lacked inode-to-path reverse hardlink lookup without full filesystem walks (<code>SCOPE03</code>).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How the Go CLI Baseline Worked</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>User launched <code>starkscan.exe</code> directly or via WinForms IPC with approved root directories.</div></li>
+              <li><span>02</span><div><code>scope.go</code> resolved symlinks, verified component confinement, and re-checked open <code>O_RDONLY</code> descriptors.</div></li>
+              <li><span>03</span><div>Lowercase pre-filters triggered Go detection rules for secrets, malware lures, traits, and file exposures.</div></li>
+              <li><span>04</span><div>Engine emitted redacted text or JSON output with deterministic CLI exit codes (<code>0</code> clean, <code>1</code> at/above threshold).</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-secondary btn-sm" href="#live-run">Inspect Live Test Run ↑</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/security_spec.md" target="_blank" rel="noopener noreferrer">Initial Security Spec ↗</a>
+          </div>
+        </article>
+
+        <!-- Current Cross-Platform StarkScan -->
+        <article class="compare-col is-upgraded" data-tone="cobalt">
+          <div class="compare-header">
+            <div>
+              <span class="meta-note is-accent">Current Platform · Web, Desktop &amp; Android</span>
+              <h3>StarkScan (TypeScript + SBOM)</h3>
+            </div>
+            <span class="meta-note is-live">46/46 tests + GitHub CI</span>
+          </div>
+
+          <div class="pros-cons">
+            <div>
+              <h4>Capabilities Delivered on Roadmap</h4>
+              <ul>
+                <li>Live at <code>starkscan.ai.studio</code> as a browser/Offline PWA (<code>public/sw.js</code>), native Windows <code>.exe</code> Installer + background <strong>Downloads Guard</strong> (Bun), and <strong>Capacitor 9 Android APK</strong>—slimmed from &gt;418 MB to a 9.8 MB workspace (1.9 MB <code>dist/</code>).</li>
+                <li>Expands detection with custom <code>.yar</code> YARA rules (<code>MAL019</code>), Shannon entropy (&ge;4.2, <code>SEC019</code>), safe <code>fflate</code> zip scanning (500 files / 64 MB / 50× bomb guard), Android binary <code>AndroidManifest.xml</code> checks (<code>APK001–002</code>), and CycloneDX v1.5 SBOM + OSV.dev CVE queries (<code>DEP001–002</code>).</li>
+                <li>Adds dual Client/Server <strong>Application Firewall</strong> (CSP, rate limits, prototype-pollution guards), salted <code>sha256p:</code> path pseudonymization, OASIS SARIF v2.1.0 exports, <code>⌘K</code> palette, and Standard vs. Security Pro progressive UI.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Current Trade-offs &amp; Scope Boundaries</h4>
+              <ul>
+                <li>Standalone desktop installers are excluded from the live web container (<code>dist/</code> stays 1.9 MB; full workspace 9.8 MB) and served optionally via <code>STARKSCAN_RELEASES_URL</code> redirects.</li>
+                <li>OSV.dev vulnerability lookup requires optional outbound opt-in during SBOM checks, unlike strict offline file inspection.</li>
+                <li>Windows release binaries remain self-signed outside commercial EV code-signing certificates.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <p class="field-label">How StarkScan Works Today</p>
+            <ol class="flow-steps">
+              <li><span>01</span><div>User drops files/zips/APKs in Browser PWA, enables Windows <code>Downloads Guard</code>, or scans shared packages on Android.</div></li>
+              <li><span>02</span><div>Client/Server <strong>App Firewall</strong> (<code>src/firewall.ts</code>) + <code>src/scope.ts</code> confine paths, enforce archive limits, and block prototype keys.</div></li>
+              <li><span>03</span><div>Engines run regexes, Shannon entropy, custom <code>.yar</code> YARA rules, APK manifest inspection, and CycloneDX SBOM dependency graph extraction.</div></li>
+              <li><span>04</span><div>Engine outputs OASIS SARIF v2.1.0 / CSV / PDF reports—or syncs salted <code>sha256p:</code> redacted findings to Firebase Firestore RBAC.</div></li>
+            </ol>
+          </div>
+
+          <div class="action-group compare-footer">
+            <a class="btn btn-primary btn-sm" href="https://starkscan.ai.studio/" target="_blank" rel="noopener noreferrer">Launch Live StarkScan ↗</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">Open StarkScan GitHub ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/PRD.md" target="_blank" rel="noopener noreferrer">Read PRD ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="matrix-wrap" style="margin-top:24px;">
         <table class="matrix-table">
           <thead>
             <tr>
-              <th>Guarantee / Subsystem</th>
-              <th>Implementation in <code>manojkumarpm651-hub/starkscan</code></th>
-              <th>Honest Limitation</th>
+              <th>Dimension</th>
+              <th>Go CLI Baseline (Initial)</th>
+              <th>StarkScan (Current Cross-Platform Build)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th>Path &amp; Symlink Confinement</th>
-              <td><code>internal/scope/scope.go</code> resolves symlinks &amp; checks containment by path component (never string prefix), then re-stats open <code>O_RDONLY</code> file descriptors.</td>
-              <td>Enforced in-process rather than OS AppContainer sandboxing; a bug in the binary is not kernel-contained.</td>
+              <th>Runtime &amp; Distribution</th>
+              <td>Zero-dependency Go binary + separate WinForms C# IPC wrapper</td>
+              <td>React 19 + TypeScript + Vite 8 + Express 5 + Firebase RBAC + Offline PWA (<code>starkscan.ai.studio</code>) + Bun <code>.exe</code> &amp; Capacitor 9 Android APK (1.9 MB <code>dist/</code>)</td>
             </tr>
             <tr>
-              <th>Hardlink Escape Check</th>
-              <td>Checks link count on the open handle; Windows enumerates all filenames via <code>FindFirstFileNameW</code> and blocks outside hardlinks (<code>SCOPE02</code>).</td>
-              <td>POSIX offers no inode-to-path reverse lookup without walking the filesystem (<code>SCOPE03</code> notice).</td>
+              <th>Confinement &amp; Firewall</th>
+              <td><code>internal/scope/scope.go</code> path-component confinement + <code>FindFirstFileNameW</code> hardlink blocking (<code>SCOPE01–03</code>)</td>
+              <td><code>src/scope.ts</code> + Archive zip-bomb bounds (500 entries / 64 MB / 50× ratio) + Dual Client/Server <strong>Application Firewall</strong></td>
             </tr>
             <tr>
-              <th>Literal Pre-Filters</th>
-              <td>Vectorised lowercase literal checks before running regexes deliver ~27× speedup (~0.7 ms/file), verified by <code>TestPrefiltersAcceptEveryKnownPositive</code>.</td>
-              <td>Archives (<code>.zip</code>, <code>.tar.gz</code>, <code>.7z</code>) and split/encoded secrets are not unpacked or de-obfuscated.</td>
+              <th>Detection &amp; SBOM</th>
+              <td>4 regex engines (Secrets, Malware, Traits, Exposure) + lowercase pre-filters (~0.7 ms/file)</td>
+              <td>Adds custom <code>.yar</code> YARA engine (<code>MAL019</code>), Shannon entropy (&ge;4.2, <code>SEC019</code>), <code>fflate</code> archives, APK manifest analysis (<code>APK001–002</code>), and CycloneDX v1.5 + OSV.dev CVEs</td>
             </tr>
             <tr>
-              <th>Desktop GUI Separation</th>
-              <td>Windows Forms front-end spawns the Go CLI as a separate process using temp-file JSON IPC—zero scan logic lives in the GUI.</td>
-              <td>Release binaries are unsigned; Windows SmartScreen prompts on first launch.</td>
+              <th>Privacy &amp; Compliance</th>
+              <td>Head-4 / tail-2 secret masking in CLI text &amp; JSON output</td>
+              <td>Secret redaction + salted <code>sha256p:</code> path pseudonymization (<code>cloud-privacy.ts</code>) + OASIS SARIF v2.1.0, CSV, and PDF exports</td>
+            </tr>
+            <tr>
+              <th>UX &amp; Automation</th>
+              <td>WinForms IPC picker &amp; PowerShell CLI flags (<code>-checks</code>, <code>-min-severity</code>, <code>-fail-on</code>)</td>
+              <td>Standard vs. Security Pro progressive UI, <code>⌘K</code> Command Palette, Windows tray <code>Downloads Guard</code> watcher, and Firebase Auth history</td>
+            </tr>
+            <tr>
+              <th>Verification</th>
+              <td>Go test suite (<code>TestPrefiltersAcceptEveryKnownPositive</code>)</td>
+              <td><strong>46/46 automated unit &amp; firewall tests</strong> (<code>node:test</code> / <code>tsx</code>) + ESLint Firebase Rules audit + GitHub Actions CI + live 5-fixture scan</td>
             </tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- 3. Product & Engineering Documentation -->
+    <section aria-labelledby="docs-heading">
+      <div class="block-head">
+        <p class="eyebrow">03 · Product &amp; Engineering Documents</p>
+        <h2 id="docs-heading">PRDs, Security Architecture &amp; Test Plans</h2>
+        <p>Every specification and engineering document maintained in <code>manojkumarpm651-hub/starkscan</code>.</p>
+      </div>
+
+      <div class="doc-link-grid" data-tone="cobalt">
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/PRD.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Product Spec</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Product Requirements Document (PRD)</div>
+            <p class="doc-card-desc">StarkScan scope, Standard vs. Security Pro personas, Downloads Guard, and Android APK goals.</p>
+          </div>
+          <span class="doc-card-path">docs/PRD.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Architecture</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">System Architecture</div>
+            <p class="doc-card-desc">React 19 + Express 5 workspace, Bun desktop packaging, Capacitor Android bridge, and 9.8 MB slimming.</p>
+          </div>
+          <span class="doc-card-path">docs/ARCHITECTURE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/SECURITY_AND_ACCESS_PLAN.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Security</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Security &amp; Access Plan</div>
+            <p class="doc-card-desc">Dual App Firewall rules, path confinement, zip-bomb caps, sha256p: hashing, and Firestore RBAC.</p>
+          </div>
+          <span class="doc-card-path">docs/SECURITY_AND_ACCESS_PLAN.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/INTERFACE_SPECIFICATION.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">API &amp; Output</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Interface Specification</div>
+            <p class="doc-card-desc">SARIF v2.1.0, CycloneDX v1.5 SBOM schemas, IPC payloads, and Express firewall contracts.</p>
+          </div>
+          <span class="doc-card-path">docs/INTERFACE_SPECIFICATION.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/TEST_PLAN.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Verification</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Test Plan &amp; Coverage</div>
+            <p class="doc-card-desc">Verification criteria across all 46 engine, YARA, SBOM, APK, and App Firewall unit tests.</p>
+          </div>
+          <span class="doc-card-path">docs/TEST_PLAN.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/TIMELINE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Changelog</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Build &amp; Evolution Timeline</div>
+            <p class="doc-card-desc">Roadmap &amp; iteration log from the Go CLI baseline to cross-platform TypeScript, slimming, and firewalling.</p>
+          </div>
+          <span class="doc-card-path">docs/TIMELINE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Operations</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">User &amp; Analyst Guide</div>
+            <p class="doc-card-desc">Using Standard vs. Security Pro views, Windows Downloads Guard, custom .yar rules, and SARIF exports.</p>
+          </div>
+          <span class="doc-card-path">docs/USER_GUIDE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/starkscan/blob/main/docs/BUILDABLE_TASKS.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Delivery</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Buildable Tasks Backlog</div>
+            <p class="doc-card-desc">Sprint-ready acceptance criteria across confinement, YARA/SBOM engines, packaging, and CI verification.</p>
+          </div>
+          <span class="doc-card-path">docs/BUILDABLE_TASKS.md</span>
+        </a>
       </div>
     </section>
   </div>
@@ -361,6 +402,8 @@
       <div class="footer-links">
         <a href="../index.html">Back to Portfolio</a>
         <a href="northstar.html">Northstar v1 vs v2</a>
+        <a href="snapledger.html">SnapLedger v2.1</a>
+        <a href="https://starkscan.ai.studio/" target="_blank" rel="noopener noreferrer">Try StarkScan Live ↗</a>
         <a href="https://github.com/manojkumarpm651-hub/starkscan" target="_blank" rel="noopener noreferrer">StarkScan GitHub ↗</a>
       </div>
     </div>
@@ -368,7 +411,6 @@
 </footer>
 
 <script src="../js/chrome-motion.js"></script>
-<script src="../js/starkscan-engine.js"></script>
 <script src="../js/dossier.js"></script>
 </body>
 </html>

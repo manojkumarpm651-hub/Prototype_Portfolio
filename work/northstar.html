@@ -89,6 +89,8 @@
         <a class="btn btn-secondary" href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Launch Old Northstar (v1) ↗</a>
         <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded" target="_blank" rel="noopener noreferrer">New GitHub Repo ↗</a>
         <a class="btn btn-secondary" href="https://github.com/manojkumarpm651-hub/northstar-navigator-guide" target="_blank" rel="noopener noreferrer">Old GitHub Repo ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/PRD.md" target="_blank" rel="noopener noreferrer">Product PRD ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/TEST_REPORT.md" target="_blank" rel="noopener noreferrer">Test Report ↗</a>
       </div>
     </div>
   </section>
@@ -155,7 +157,7 @@
               <span class="meta-note is-accent">Edition v2 · Full-Stack Platform</span>
               <h3>New Northstar (Upgraded)</h3>
             </div>
-            <span class="meta-note is-live">58/58 tests</span>
+            <span class="meta-note is-live">70/70 verified (47 auto)</span>
           </div>
 
           <div class="pros-cons">
@@ -164,7 +166,7 @@
               <ul>
                 <li>Auto-adaptive companion infers conditions (e.g., T2D + CKD) from natural questions—eliminating manual topic pickers.</li>
                 <li>Pre-model TypeScript safety gates catch <code>911</code> red flags, <code>988</code> crises, and explicit dosing demands (e.g., amlodipine/methotrexate) in 1–3 ms before Gemini is ever called.</li>
-                <li>Includes independent Hospital Staff Portal, 2-tier Primary/Secondary Admin QA console, SSE streaming, WAV read-aloud TTS, and 14 Firestore RBAC collections verified by 17 adversarial tests.</li>
+                <li>Includes independent Hospital Staff Portal, 2-tier Primary/Secondary Admin QA console, SSE streaming, WAV read-aloud TTS, semantic <code>SiteFooter</code> + 5-tab <code>ComplianceModal</code>, and 14 Firestore RBAC collections verified by 47 automated tests (70/70 total checks).</li>
               </ul>
             </div>
             <div>
@@ -240,7 +242,7 @@
             <tr>
               <th>Verification</th>
               <td>10/10 scenario walkthroughs + Lighthouse audit</td>
-              <td>58/58 automated checks (9 unit, 5 privacy, 4 API guards, 17 adversarial RBAC, 13 HTTP, 10 browser E2E)</td>
+              <td><strong>70/70 verified checks</strong> (47/47 automated across 6 suites: <code>northstar-engine</code>, <code>account-privacy</code>, <code>knowledge-base</code>, <code>security</code>, <code>api-contract</code>, <code>firestore.rules</code> + 13 Gemini HTTP + 10 E2E)</td>
             </tr>
           </tbody>
         </table>
@@ -282,15 +284,108 @@
         </figure>
       </div>
     </section>
+
+    <!-- 4. Product & Engineering Documentation -->
+    <section aria-labelledby="docs-heading">
+      <div class="block-head">
+        <p class="eyebrow">04 · Product &amp; Engineering Documents</p>
+        <h2 id="docs-heading">PRDs, Security Architecture &amp; Test Reports</h2>
+        <p>Every specification and verification artifact linked directly from <code>manojkumarpm651-hub/NorthStar_Upgraded</code>.</p>
+      </div>
+
+      <div class="doc-link-grid">
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/PRD.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Product Spec</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Product Requirements Document (v2.1)</div>
+            <p class="doc-card-desc">Version 2.1 spec: CMS PIN positioning, FDA non-device boundary, personas, ComplianceModal, and acceptance KPIs.</p>
+          </div>
+          <span class="doc-card-path">PRD.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Engineering</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">System Architecture</div>
+            <p class="doc-card-desc">TanStack Start, Nitro server routes, SSE pipeline, and 14 Firestore RBAC collections.</p>
+          </div>
+          <span class="doc-card-path">ARCHITECTURE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/SECURITY_ACCESS_PLAN.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Security</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Security &amp; Access Plan</div>
+            <p class="doc-card-desc">Pre-model 911/988 &amp; dosing gates, XML prompt isolation, RBAC rules, and ComplianceModal.</p>
+          </div>
+          <span class="doc-card-path">SECURITY_ACCESS_PLAN.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/TEST_REPORT.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Verification</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">70/70 Test Execution Report</div>
+            <p class="doc-card-desc">Full evidence across 47 automated unit/contract/rules tests, 13 Gemini HTTP, and 10 E2E runs.</p>
+          </div>
+          <span class="doc-card-path">TEST_REPORT.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/BUILD_REPORT.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Build Log</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Release &amp; Build Report</div>
+            <p class="doc-card-desc">Production build output, TypeScript checks, and release readiness notes.</p>
+          </div>
+          <span class="doc-card-path">BUILD_REPORT.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/INTERFACE_SPEC.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">API &amp; Schema</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Interface Specification</div>
+            <p class="doc-card-desc">HTTP/SSE contracts (/api/chat, /api/tts), TypeScript schemas, Firestore collections, and accessibility specs.</p>
+          </div>
+          <span class="doc-card-path">INTERFACE_SPEC.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/TASKS.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Delivery</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Engineering Task Backlog</div>
+            <p class="doc-card-desc">Completed baseline epics (EPIC-01 to EPIC-05) and next-phase regulated PHI hardening tasks.</p>
+          </div>
+          <span class="doc-card-path">TASKS.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/USER_GUIDE.md" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Operations</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">User &amp; Role Guides</div>
+            <p class="doc-card-desc">Operational walkthroughs for Patients &amp; Caregivers, Hospital Staff, and Governance Admins.</p>
+          </div>
+          <span class="doc-card-path">USER_GUIDE.md</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/Northstar_Case_Study.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Executive PDF</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Northstar Case Study PDF</div>
+            <p class="doc-card-desc">Downloadable product evolution case study &amp; safety narrative.</p>
+          </div>
+          <span class="doc-card-path">Northstar_Case_Study.pdf</span>
+        </a>
+        <a class="doc-card-link" href="https://github.com/manojkumarpm651-hub/NorthStar_Upgraded/blob/main/Northstar_Test_Report.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="doc-card-top"><span class="doc-card-kicker">Audit PDF</span><span class="doc-card-arrow">↗</span></div>
+            <div class="doc-card-title">Northstar Test Report PDF</div>
+            <p class="doc-card-desc">Formatted test verification report packaged in the repository.</p>
+          </div>
+          <span class="doc-card-path">Northstar_Test_Report.pdf</span>
+        </a>
+      </div>
+    </section>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-bottom" style="padding-top:0;">
-      <span>Next case study: <a href="starkscan.html">StarkScan Virtual Security Scanner →</a></span>
+      <span>Next case study: <a href="snapledger.html">Snap-to-Stock v1.0 → SnapLedger v2.1 →</a></span>
       <div class="footer-links">
         <a href="../index.html">Back to Portfolio</a>
+        <a href="starkscan.html">StarkScan Case Study</a>
         <a href="https://northstar-navigator-guide.lovable.app" target="_blank" rel="noopener noreferrer">Try v1 ↗</a>
         <a href="https://northstar-navigator-guide.ai.studio/" target="_blank" rel="noopener noreferrer">Try v2 ↗</a>
       </div>
