@@ -21,7 +21,7 @@ test('all HTML pages enforce strict CSP and valid local assets/links', () => {
     for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
       const ref = match[1];
       if (/^(https?:|mailto:|#)/.test(ref)) continue;
-      const cleanRef = ref.split('#')[0];
+      const cleanRef = ref.split('#')[0].split('?')[0];
       if (!cleanRef) continue;
       const resolved = path.resolve(dir === '.' ? '.' : dir, cleanRef);
       assert.equal(
